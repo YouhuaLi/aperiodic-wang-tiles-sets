@@ -1,0 +1,2307 @@
+{
+ "nodes": [
+  {
+   "id": 0,
+   "size": 14,
+   "parent": null,
+   "known": [],
+   "tiles": [
+    "CKAN",
+    "ALAK",
+    "BLAN",
+    "CNBN",
+    "CNCM",
+    "APBP",
+    "COCQ",
+    "APCO",
+    "BPCQ",
+    "DMDK",
+    "EMDN",
+    "DNDL",
+    "DODP",
+    "DQEP"
+   ]
+  },
+  {
+   "id": 1,
+   "size": 16,
+   "parent": 0,
+   "known": [],
+   "tiles": [
+    "CKAN",
+    "ALAK",
+    "BLAN",
+    "CNBN",
+    "CNCM",
+    "DMDK",
+    "DNDL",
+    "A|KP|A|NO",
+    "A|LP|A|NP",
+    "A|NP|B|NO",
+    "C|NO|C|MQ",
+    "A|NP|C|MO",
+    "B|NP|C|MQ",
+    "D|MO|D|KP",
+    "D|MQ|D|NP",
+    "D|NO|D|LP"
+   ]
+  },
+  {
+   "id": 2,
+   "size": 17,
+   "parent": 0,
+   "known": [],
+   "tiles": [
+    "CKAN",
+    "BLAN",
+    "CNBN",
+    "CNCM",
+    "DMDK",
+    "EMDN",
+    "DNDL",
+    "A|PL|B|PK",
+    "B|PL|B|PN",
+    "C|ON|C|QM",
+    "C|PK|C|ON",
+    "B|PL|C|ON",
+    "C|PN|C|QN",
+    "D|ON|D|PL",
+    "D|QM|E|PK",
+    "E|QM|E|PN",
+    "D|QN|E|PL"
+   ]
+  },
+  {
+   "id": 3,
+   "size": 15,
+   "parent": 0,
+   "known": [
+    {
+     "name": "15",
+     "sym": "rot90"
+    }
+   ],
+   "tiles": [
+    "CKAN",
+    "CNBN",
+    "CNCM",
+    "COCQ",
+    "APCO",
+    "BPCQ",
+    "CD|M|AD|N",
+    "AD|N|AD|K",
+    "BD|N|AD|N",
+    "CE|M|BD|N",
+    "CE|M|CD|M",
+    "AD|O|BD|P",
+    "AD|O|CD|O",
+    "AD|Q|CE|O",
+    "BD|Q|CE|Q"
+   ]
+  },
+  {
+   "id": 4,
+   "size": 21,
+   "parent": 1,
+   "known": [],
+   "tiles": [
+    "A|KP|A|NO",
+    "A|LP|A|NP",
+    "A|NP|B|NO",
+    "C|NO|C|MQ",
+    "A|NP|C|MO",
+    "B|NP|C|MQ",
+    "D|MO|D|KP",
+    "D|MQ|D|NP",
+    "D|NO|D|LP",
+    "B|KPL|A|NON",
+    "A|LPL|A|NPK",
+    "B|LPL|A|NPN",
+    "C|NPK|B|NON",
+    "B|NPL|B|NON",
+    "C|NON|C|MQM",
+    "C|NPK|C|MON",
+    "C|NPN|C|MQN",
+    "D|MON|D|KPL",
+    "D|MQM|D|NPK",
+    "D|MQN|D|NPL",
+    "D|NON|D|LPL"
+   ]
+  },
+  {
+   "id": 5,
+   "size": 21,
+   "parent": 1,
+   "known": [],
+   "tiles": [
+    "A|KP|A|NO",
+    "A|LP|A|NP",
+    "A|NP|B|NO",
+    "C|NO|C|MQ",
+    "A|NP|C|MO",
+    "B|NP|C|MQ",
+    "D|MO|D|KP",
+    "D|MQ|D|NP",
+    "D|NO|D|LP",
+    "C|KNO|A|NMQ",
+    "A|KNP|A|NMO",
+    "B|KNP|A|NMQ",
+    "A|LKP|A|KNO",
+    "A|LLP|A|KNP",
+    "A|LNP|A|NNO",
+    "C|NNO|B|NMQ",
+    "C|NNO|C|MMQ",
+    "D|MMQ|D|KNP",
+    "D|NMO|D|LKP",
+    "D|NMQ|D|LNP",
+    "D|NNO|D|LLP"
+   ]
+  },
+  {
+   "id": 6,
+   "size": 15,
+   "parent": 1,
+   "known": [],
+   "tiles": [
+    "CKAN",
+    "CNBN",
+    "CNCM",
+    "A|NP|B|NO",
+    "C|NO|C|MQ",
+    "A|NP|C|MO",
+    "B|NP|C|MQ",
+    "CD|M|AD|N",
+    "AD|N|AD|K",
+    "BD|N|AD|N",
+    "AD|MO|AD|NO",
+    "AD|NO|AD|NP",
+    "AD|MQ|BD|NO",
+    "AD|MQ|CD|MO",
+    "BD|MQ|CD|MQ"
+   ]
+  },
+  {
+   "id": 7,
+   "size": 21,
+   "parent": 2,
+   "known": [],
+   "tiles": [
+    "B|PL|B|PN",
+    "C|ON|C|QM",
+    "C|PK|C|ON",
+    "B|PL|C|ON",
+    "C|PN|C|QN",
+    "D|ON|D|PL",
+    "D|QM|E|PK",
+    "E|QM|E|PN",
+    "D|QN|E|PL",
+    "C|PLK|B|PKN",
+    "B|PLL|B|PKN",
+    "C|PLN|B|PNN",
+    "C|ONN|C|QMM",
+    "C|PKN|C|ONM",
+    "C|PLN|C|ONN",
+    "C|PNN|C|QNM",
+    "D|ONM|D|PLK",
+    "E|ONM|D|PLN",
+    "D|ONN|D|PLL",
+    "E|QMM|E|PKN",
+    "E|QNM|E|PLN"
+   ]
+  },
+  {
+   "id": 8,
+   "size": 22,
+   "parent": 2,
+   "known": [],
+   "tiles": [
+    "A|PL|B|PK",
+    "B|PL|B|PN",
+    "C|ON|C|QM",
+    "C|PK|C|ON",
+    "B|PL|C|ON",
+    "C|PN|C|QN",
+    "D|ON|D|PL",
+    "D|QM|E|PK",
+    "D|QN|E|PL",
+    "B|KPL|A|NON",
+    "A|LPL|A|NPK",
+    "B|LPL|A|NPN",
+    "C|NPK|B|NON",
+    "B|NPL|B|NON",
+    "C|NON|C|MQM",
+    "C|NPK|C|MON",
+    "C|NPN|C|MQN",
+    "D|MON|D|KPL",
+    "D|MQM|D|NPK",
+    "E|MQM|D|NPN",
+    "D|MQN|D|NPL",
+    "D|NON|D|LPL"
+   ]
+  },
+  {
+   "id": 9,
+   "size": 14,
+   "parent": 2,
+   "known": [
+    {
+     "name": "14b",
+     "sym": "rot0"
+    }
+   ],
+   "tiles": [
+    "CNCM",
+    "C|ON|C|QM",
+    "C|PK|C|ON",
+    "C|PN|C|QN",
+    "CD|M|AD|N",
+    "BD|N|AD|N",
+    "CE|M|BD|N",
+    "CE|M|CD|M",
+    "AD|ON|BD|PK",
+    "BD|ON|BD|PN",
+    "CD|QM|CE|ON",
+    "BD|ON|CD|ON",
+    "BD|QN|CE|ON",
+    "CE|QM|CE|QN"
+   ]
+  },
+  {
+   "id": 10,
+   "size": 18,
+   "parent": 3,
+   "known": [],
+   "tiles": [
+    "CD|M|AD|N",
+    "AD|N|AD|K",
+    "BD|N|AD|N",
+    "CE|M|BD|N",
+    "AD|O|BD|P",
+    "AD|O|CD|O",
+    "AD|Q|CE|O",
+    "CDC|N|ADC|N",
+    "ADC|K|ADA|K",
+    "BDC|K|ADA|N",
+    "BDC|N|ADB|N",
+    "CEC|N|BDC|N",
+    "CEC|N|CDC|M",
+    "ADA|P|BDC|P",
+    "ADA|P|CDC|O",
+    "ADC|O|CEC|O",
+    "ADB|P|CEC|O",
+    "BDC|O|CEC|Q"
+   ]
+  },
+  {
+   "id": 11,
+   "size": 16,
+   "parent": 3,
+   "known": [],
+   "tiles": [
+    "CD|M|AD|N",
+    "BD|N|AD|N",
+    "CE|M|BD|N",
+    "CE|M|CD|M",
+    "AD|O|CD|O",
+    "AD|Q|CE|O",
+    "BD|Q|CE|Q",
+    "CAD|N|AAD|N",
+    "CBD|N|BAD|N",
+    "CCD|M|CAD|M",
+    "CBD|N|CAD|M",
+    "CCE|M|CBD|M",
+    "CAD|O|CCD|Q",
+    "CAD|Q|CCE|Q",
+    "AAD|O|CBD|O",
+    "BAD|O|CBD|Q"
+   ]
+  },
+  {
+   "id": 12,
+   "size": 17,
+   "parent": 4,
+   "known": [],
+   "tiles": [
+    "C|NO|C|MQ",
+    "B|NP|C|MQ",
+    "C|NPK|B|NON",
+    "C|NON|C|MQM",
+    "C|NPK|C|MON",
+    "C|NPN|C|MQN",
+    "AD|MO|AD|NO",
+    "AD|NO|AD|NP",
+    "AD|MQ|BD|NO",
+    "AD|MQ|CD|MO",
+    "BD|MQ|CD|MQ",
+    "BD|MON|AD|NON",
+    "AD|NON|AD|NPK",
+    "BD|NON|AD|NPN",
+    "CD|MQM|BD|NON",
+    "BD|MQN|BD|NON",
+    "CD|MQM|CD|MON"
+   ]
+  },
+  {
+   "id": 13,
+   "size": 17,
+   "parent": 5,
+   "known": [],
+   "tiles": [
+    "A|NP|B|NO",
+    "C|NO|C|MQ",
+    "A|NP|C|MO",
+    "B|NP|C|MQ",
+    "C|KNO|A|NMQ",
+    "A|KNP|A|NMO",
+    "B|KNP|A|NMQ",
+    "C|NNO|B|NMQ",
+    "C|NNO|C|MMQ",
+    "AD|MO|AD|NO",
+    "AD|NO|AD|NP",
+    "AD|MQ|BD|NO",
+    "AD|MMQ|AD|NMO",
+    "BD|MMQ|AD|NMQ",
+    "AD|NMO|AD|KNO",
+    "AD|NNO|AD|KNP",
+    "AD|NMQ|AD|NNO"
+   ]
+  },
+  {
+   "id": 14,
+   "size": 15,
+   "parent": 6,
+   "known": [],
+   "tiles": [
+    "AD|N|AD|K",
+    "BD|N|AD|N",
+    "AD|MO|AD|NO",
+    "AD|NO|AD|NP",
+    "AD|MQ|BD|NO",
+    "CDC|N|ADC|N",
+    "ADC|K|ADA|K",
+    "BDC|K|ADA|N",
+    "BDC|N|ADB|N",
+    "ADA|NP|ADC|NO",
+    "ADA|NP|ADB|NP",
+    "ADC|NO|BDC|NO",
+    "ADB|NP|BDC|NO",
+    "ADC|NO|CDC|MO",
+    "BDC|NO|CDC|MQ"
+   ]
+  },
+  {
+   "id": 15,
+   "size": 18,
+   "parent": 8,
+   "known": [],
+   "tiles": [
+    "C|ON|C|QM",
+    "C|PK|C|ON",
+    "C|PN|C|QN",
+    "C|NON|C|MQM",
+    "C|NPK|C|MON",
+    "C|NPN|C|MQN",
+    "AD|ON|BD|PK",
+    "BD|ON|BD|PN",
+    "CD|QM|CE|ON",
+    "BD|ON|CD|ON",
+    "BD|QN|CE|ON",
+    "BD|MON|AD|NON",
+    "AD|NON|AD|NPK",
+    "BD|NON|AD|NPN",
+    "CD|MQM|BD|NON",
+    "BD|MQN|BD|NON",
+    "CD|MQM|CD|MON",
+    "CE|MQM|CD|MQN"
+   ]
+  },
+  {
+   "id": 16,
+   "size": 16,
+   "parent": 9,
+   "known": [],
+   "tiles": [
+    "CD|M|AD|N",
+    "BD|N|AD|N",
+    "CE|M|BD|N",
+    "AD|ON|BD|PK",
+    "BD|ON|BD|PN",
+    "BD|ON|CD|ON",
+    "BD|QN|CE|ON",
+    "CDC|N|ADC|N",
+    "CEC|N|BDC|N",
+    "CEC|N|CDC|M",
+    "ADC|PK|BDC|PK",
+    "BDC|PK|BDC|PN",
+    "CDC|ON|CEC|ON",
+    "BDC|PK|CDC|ON",
+    "BDC|PN|CEC|ON",
+    "CEC|ON|CEC|QN"
+   ]
+  },
+  {
+   "id": 17,
+   "size": 23,
+   "parent": 10,
+   "known": [],
+   "tiles": [
+    "CDC|N|ADC|N",
+    "BDC|K|ADA|N",
+    "BDC|N|ADB|N",
+    "CEC|N|BDC|N",
+    "CEC|N|CDC|M",
+    "ADA|P|CDC|O",
+    "ADC|O|CEC|O",
+    "ADB|P|CEC|O",
+    "BDC|O|CEC|Q",
+    "CDCBD|N|ADCAD|N",
+    "ADCAD|N|ADAAD|K",
+    "BDCAD|N|ADAAD|N",
+    "BDCBD|N|ADBAD|N",
+    "CECCD|M|BDCAD|N",
+    "CECBD|N|BDCAD|N",
+    "CECCE|M|BDCBD|N",
+    "CECCE|M|CDCBD|M",
+    "ADAAD|O|BDCBD|P",
+    "ADAAD|O|CDCBD|O",
+    "ADCAD|O|CECCD|O",
+    "ADCAD|Q|CECCE|O",
+    "ADBAD|O|CECBD|O",
+    "BDCAD|Q|CECCE|Q"
+   ]
+  },
+  {
+   "id": 18,
+   "size": 21,
+   "parent": 11,
+   "known": [],
+   "tiles": [
+    "CAD|N|AAD|N",
+    "CBD|N|BAD|N",
+    "CCD|M|CAD|M",
+    "CBD|N|CAD|M",
+    "CCE|M|CBD|M",
+    "CAD|O|CCD|Q",
+    "CAD|Q|CCE|Q",
+    "AAD|O|CBD|O",
+    "BAD|O|CBD|Q",
+    "CADCD|M|AADAD|N",
+    "CADBD|N|AADAD|N",
+    "CBDCD|M|BADAD|N",
+    "CCDCE|M|CADCD|M",
+    "CBDCD|M|CADAD|M",
+    "CBDCE|M|CADBD|M",
+    "CCECE|M|CBDCD|M",
+    "CADAD|Q|CCDCE|Q",
+    "CADBD|Q|CCECE|Q",
+    "AADAD|O|CBDCD|O",
+    "AADAD|Q|CBDCE|O",
+    "BADAD|Q|CBDCE|Q"
+   ]
+  },
+  {
+   "id": 19,
+   "size": 22,
+   "parent": 12,
+   "known": [],
+   "tiles": [
+    "C|NPK|B|NON",
+    "C|NON|C|MQM",
+    "C|NPK|C|MON",
+    "C|NPN|C|MQN",
+    "BD|MON|AD|NON",
+    "AD|NON|AD|NPK",
+    "BD|NON|AD|NPN",
+    "CD|MQM|BD|NON",
+    "BD|MQN|BD|NON",
+    "B|NPKNP|B|NONMQ",
+    "C|NONNO|C|MQMMQ",
+    "C|NPKNO|C|MONMQ",
+    "B|NPKNP|C|MONMQ",
+    "C|NPNNO|C|MQNMQ",
+    "AD|MONMQ|AD|NONNO",
+    "AD|NONMO|AD|NPKNO",
+    "AD|NONNO|AD|NPKNP",
+    "AD|NONMQ|AD|NPNNO",
+    "AD|MQMMQ|BD|NONMO",
+    "BD|MQMMQ|BD|NONMQ",
+    "AD|MQNMQ|BD|NONNO",
+    "BD|MQMMQ|CD|MONMQ"
+   ]
+  },
+  {
+   "id": 20,
+   "size": 21,
+   "parent": 12,
+   "known": [],
+   "tiles": [
+    "C|NON|C|MQM",
+    "C|NPK|C|MON",
+    "C|NPN|C|MQN",
+    "BD|MON|AD|NON",
+    "AD|NON|AD|NPK",
+    "BD|NON|AD|NPN",
+    "CD|MQM|BD|NON",
+    "BD|MQN|BD|NON",
+    "CD|MQM|CD|MON",
+    "C|NONON|C|MQMQM",
+    "C|NONPK|C|MQMON",
+    "C|NONPN|C|MQMQN",
+    "C|NPNPK|C|MQNON",
+    "AD|MONON|AD|NONPK",
+    "AD|NONON|AD|NPNPK",
+    "BD|MQMON|BD|NONON",
+    "AD|MQNON|BD|NONPK",
+    "BD|MQNON|BD|NONPN",
+    "BD|MQMON|CD|MONON",
+    "CD|MQMQM|CD|MQNON",
+    "BD|MQMQN|CD|MQNON"
+   ]
+  },
+  {
+   "id": 21,
+   "size": 16,
+   "parent": 12,
+   "known": [],
+   "tiles": [
+    "AD|MO|AD|NO",
+    "AD|NO|AD|NP",
+    "AD|MQ|BD|NO",
+    "BD|MON|AD|NON",
+    "AD|NON|AD|NPK",
+    "BD|NON|AD|NPN",
+    "ADC|NO|BDC|NO",
+    "ADB|NP|BDC|NO",
+    "ADC|NO|CDC|MO",
+    "BDC|NO|CDC|MQ",
+    "BDC|NPK|ADC|NON",
+    "ADC|NPK|ADB|NPK",
+    "BDC|NPK|ADB|NPN",
+    "CDC|NON|BDC|NON",
+    "BDC|NPN|BDC|NON",
+    "CDC|NON|CDC|MON"
+   ]
+  },
+  {
+   "id": 22,
+   "size": 21,
+   "parent": 13,
+   "known": [],
+   "tiles": [
+    "C|KNO|A|NMQ",
+    "A|KNP|A|NMO",
+    "B|KNP|A|NMQ",
+    "C|NNO|B|NMQ",
+    "C|NNO|C|MMQ",
+    "AD|MMQ|AD|NMO",
+    "AD|NMO|AD|KNO",
+    "AD|NNO|AD|KNP",
+    "AD|NMQ|AD|NNO",
+    "A|KNONP|A|NMQMO",
+    "A|KNPNP|A|NMQNO",
+    "A|NNONP|B|NMQMO",
+    "C|NNONO|C|MMQMQ",
+    "A|NNONP|C|MMQMO",
+    "B|NNONP|C|MMQMQ",
+    "AD|MMQMO|AD|NMONO",
+    "AD|MMQMQ|AD|NMQNO",
+    "AD|NMONO|AD|KNONP",
+    "AD|NNONO|AD|KNPNP",
+    "AD|NMQMO|AD|NNONO",
+    "AD|NMQNO|AD|NNONP"
+   ]
+  },
+  {
+   "id": 23,
+   "size": 22,
+   "parent": 13,
+   "known": [],
+   "tiles": [
+    "C|KNO|A|NMQ",
+    "B|KNP|A|NMQ",
+    "C|NNO|B|NMQ",
+    "C|NNO|C|MMQ",
+    "AD|MMQ|AD|NMO",
+    "BD|MMQ|AD|NMQ",
+    "AD|NMO|AD|KNO",
+    "AD|NNO|AD|KNP",
+    "AD|NMQ|AD|NNO",
+    "A|NPKNP|B|NONMO",
+    "B|NPKNP|B|NONMQ",
+    "C|NONNO|C|MQMMQ",
+    "C|NPKNO|C|MONMQ",
+    "B|NPKNP|C|MONMQ",
+    "C|NPNNO|C|MQNMQ",
+    "AD|MONMQ|AD|NONNO",
+    "AD|NONMO|AD|NPKNO",
+    "AD|NONNO|AD|NPKNP",
+    "AD|NONMQ|AD|NPNNO",
+    "AD|MQMMQ|BD|NONMO",
+    "BD|MQMMQ|BD|NONMQ",
+    "AD|MQNMQ|BD|NONNO"
+   ]
+  },
+  {
+   "id": 24,
+   "size": 19,
+   "parent": 14,
+   "known": [],
+   "tiles": [
+    "CDC|N|ADC|N",
+    "BDC|K|ADA|N",
+    "BDC|N|ADB|N",
+    "ADA|NP|ADC|NO",
+    "ADC|NO|BDC|NO",
+    "ADB|NP|BDC|NO",
+    "ADC|NO|CDC|MO",
+    "BDC|NO|CDC|MQ",
+    "CDCBD|N|ADCAD|N",
+    "ADCAD|N|ADAAD|K",
+    "BDCAD|N|ADAAD|N",
+    "BDCBD|N|ADBAD|N",
+    "ADAAD|NO|ADCAD|NO",
+    "ADAAD|NO|ADBAD|NP",
+    "ADCAD|MO|BDCAD|NO",
+    "ADCAD|MQ|BDCBD|NO",
+    "ADBAD|NO|BDCAD|NO",
+    "ADCAD|MQ|CDCBD|MO",
+    "BDCAD|MQ|CDCBD|MQ"
+   ]
+  },
+  {
+   "id": 25,
+   "size": 16,
+   "parent": 15,
+   "known": [
+    {
+     "name": "Z16",
+     "sym": "rot90"
+    }
+   ],
+   "tiles": [
+    "AD|ON|BD|PK",
+    "BD|ON|BD|PN",
+    "BD|MON|AD|NON",
+    "AD|NON|AD|NPK",
+    "BD|NON|AD|NPN",
+    "BD|MQN|BD|NON",
+    "ADC|PK|BDC|PK",
+    "BDC|PK|BDC|PN",
+    "CDC|ON|CEC|ON",
+    "BDC|PK|CDC|ON",
+    "BDC|PN|CEC|ON",
+    "BDC|NPK|ADC|NON",
+    "CDC|NON|BDC|NON",
+    "BDC|NPN|BDC|NON",
+    "CDC|NON|CDC|MON",
+    "CEC|NON|CDC|MQN"
+   ]
+  },
+  {
+   "id": 26,
+   "size": 18,
+   "parent": 16,
+   "known": [],
+   "tiles": [
+    "CEC|N|BDC|N",
+    "CEC|N|CDC|M",
+    "CDC|ON|CEC|ON",
+    "BDC|PK|CDC|ON",
+    "BDC|PN|CEC|ON",
+    "CEC|ON|CEC|QN",
+    "CDCBD|N|ADCAD|N",
+    "CECCD|M|BDCAD|N",
+    "CECBD|N|BDCAD|N",
+    "CECCE|M|BDCBD|N",
+    "CECCE|M|CDCBD|M",
+    "ADCAD|ON|BDCBD|PK",
+    "BDCAD|ON|BDCBD|PN",
+    "CDCBD|ON|CECCD|ON",
+    "CDCBD|QN|CECCE|ON",
+    "BDCAD|ON|CDCBD|ON",
+    "BDCBD|ON|CECBD|ON",
+    "CECBD|QN|CECCE|QN"
+   ]
+  },
+  {
+   "id": 27,
+   "size": 17,
+   "parent": 19,
+   "known": [],
+   "tiles": [
+    "AD|NON|AD|NPK",
+    "AD|MONMQ|AD|NONNO",
+    "AD|NONMO|AD|NPKNO",
+    "AD|NONNO|AD|NPKNP",
+    "AD|NONMQ|AD|NPNNO",
+    "BDC|NPK|ADC|NON",
+    "ADC|NPK|ADB|NPK",
+    "BDC|NPK|ADB|NPN",
+    "CDC|NON|BDC|NON",
+    "BDC|NPN|BDC|NON",
+    "ADC|NPKNO|ADC|NONNO",
+    "ADB|NPKNP|ADC|NONNO",
+    "ADB|NPKNP|ADB|NPNNO",
+    "ADC|NONNO|BDC|NONMO",
+    "BDC|NONNO|BDC|NONMQ",
+    "ADC|NPNNO|BDC|NONNO",
+    "BDC|NONNO|CDC|MONMQ"
+   ]
+  },
+  {
+   "id": 28,
+   "size": 17,
+   "parent": 20,
+   "known": [],
+   "tiles": [
+    "BD|MON|AD|NON",
+    "AD|NON|AD|NPK",
+    "BD|NON|AD|NPN",
+    "AD|MONON|AD|NONPK",
+    "AD|NONON|AD|NPNPK",
+    "AD|MQNON|BD|NONPK",
+    "BD|MQNON|BD|NONPN",
+    "BDC|NPK|ADC|NON",
+    "CDC|NON|BDC|NON",
+    "BDC|NPN|BDC|NON",
+    "CDC|NON|CDC|MON",
+    "BDC|NONPK|BDC|NONON",
+    "ADC|NPNPK|BDC|NONPK",
+    "BDC|NPNPK|BDC|NONPN",
+    "BDC|NONPK|CDC|MONON",
+    "CDC|NONON|CDC|MQNON",
+    "BDC|NONPN|CDC|MQNON"
+   ]
+  },
+  {
+   "id": 29,
+   "size": 17,
+   "parent": 21,
+   "known": [],
+   "tiles": [
+    "ADC|NO|BDC|NO",
+    "ADC|NO|CDC|MO",
+    "BDC|NO|CDC|MQ",
+    "BDC|NPK|ADC|NON",
+    "CDC|NON|BDC|NON",
+    "BDC|NPN|BDC|NON",
+    "CDC|NON|CDC|MON",
+    "ADCAD|MO|BDCAD|NO",
+    "ADCAD|MQ|BDCBD|NO",
+    "ADBAD|NO|BDCAD|NO",
+    "ADCAD|MQ|CDCBD|MO",
+    "BDCAD|MQ|CDCBD|MQ",
+    "BDCAD|NON|ADCAD|NON",
+    "ADCAD|NON|ADBAD|NPK",
+    "BDCAD|NON|ADBAD|NPN",
+    "CDCBD|MON|BDCAD|NON",
+    "BDCBD|NON|BDCAD|NON"
+   ]
+  },
+  {
+   "id": 30,
+   "size": 18,
+   "parent": 25,
+   "known": [],
+   "tiles": [
+    "BD|MON|AD|NON",
+    "BD|NON|AD|NPN",
+    "BD|MQN|BD|NON",
+    "CDC|NON|BDC|NON",
+    "BDC|NPN|BDC|NON",
+    "CDC|NON|CDC|MON",
+    "CEC|NON|CDC|MQN",
+    "BD|ONMON|BD|PKNON",
+    "AD|ONNON|BD|PKNPK",
+    "BD|ONNON|BD|PKNPN",
+    "BD|ONMQN|BD|PNNON",
+    "BDC|PKNPK|BDC|PKNON",
+    "BDC|PKNPN|BDC|PNNON",
+    "CDC|ONNON|CEC|ONMON",
+    "CEC|ONNON|CEC|ONMQN",
+    "CDC|PKNON|CDC|ONNON",
+    "BDC|PKNPN|CDC|ONNON",
+    "CDC|PNNON|CEC|ONNON"
+   ]
+  },
+  {
+   "id": 31,
+   "size": 16,
+   "parent": 25,
+   "known": [],
+   "tiles": [
+    "CDC|ON|CEC|ON",
+    "BDC|PK|CDC|ON",
+    "BDC|PN|CEC|ON",
+    "CDC|NON|BDC|NON",
+    "CDC|NON|CDC|MON",
+    "CEC|NON|CDC|MQN",
+    "ADCAD|ON|BDCBD|PK",
+    "BDCAD|ON|BDCBD|PN",
+    "BDCAD|ON|CDCBD|ON",
+    "BDCBD|ON|CECBD|ON",
+    "BDCAD|NON|ADCAD|NON",
+    "CDCBD|MON|BDCAD|NON",
+    "CDCBD|MQN|BDCBD|NON",
+    "BDCBD|NON|BDCAD|NON",
+    "CDCBD|MQN|CDCBD|MON",
+    "CECBD|MQN|CDCBD|MQN"
+   ]
+  },
+  {
+   "id": 32,
+   "size": 24,
+   "parent": 26,
+   "known": [],
+   "tiles": [
+    "CDCBD|N|ADCAD|N",
+    "CECCD|M|BDCAD|N",
+    "CECBD|N|BDCAD|N",
+    "CECCE|M|BDCBD|N",
+    "ADCAD|ON|BDCBD|PK",
+    "BDCAD|ON|BDCBD|PN",
+    "CDCBD|ON|CECCD|ON",
+    "CDCBD|QN|CECCE|ON",
+    "BDCAD|ON|CDCBD|ON",
+    "BDCBD|ON|CECBD|ON",
+    "CDCBDCEC|N|ADCADBDC|N",
+    "CECCDCEC|N|BDCADCDC|N",
+    "CECBDCEC|N|BDCADBDC|N",
+    "CECCECEC|N|BDCBDCDC|N",
+    "CECCECEC|N|CDCBDCDC|M",
+    "ADCADBDC|PK|BDCBDCDC|PK",
+    "BDCADBDC|PK|BDCBDCDC|PN",
+    "CDCBDCDC|ON|CECCDCEC|ON",
+    "CDCBDCEC|ON|CECCECEC|ON",
+    "BDCADCDC|ON|CDCBDCEC|ON",
+    "BDCADBDC|PK|CDCBDCDC|ON",
+    "BDCADBDC|PN|CDCBDCEC|ON",
+    "BDCBDCDC|ON|CECBDCEC|ON",
+    "CECBDCEC|ON|CECCECEC|QN"
+   ]
+  },
+  {
+   "id": 33,
+   "size": 23,
+   "parent": 27,
+   "known": [],
+   "tiles": [
+    "AD|MONMQ|AD|NONNO",
+    "AD|NONMO|AD|NPKNO",
+    "AD|NONNO|AD|NPKNP",
+    "AD|NONMQ|AD|NPNNO",
+    "ADC|NPKNO|ADC|NONNO",
+    "ADB|NPKNP|ADC|NONNO",
+    "ADC|NONNO|BDC|NONMO",
+    "BDC|NONNO|BDC|NONMQ",
+    "ADC|NPNNO|BDC|NONNO",
+    "BDC|NONNO|CDC|MONMQ",
+    "AD|MONMQNON|AD|NONNONPK",
+    "AD|NONMONON|AD|NPKNONPK",
+    "AD|NONNONON|AD|NPKNPNPK",
+    "AD|NONMQNON|AD|NPNNONPK",
+    "BDC|NPKNONPK|ADC|NONNONON",
+    "ADC|NPKNPNPK|ADC|NONNONPK",
+    "BDC|NPKNPNPK|ADC|NONNONPN",
+    "ADC|NPKNPNPK|ADB|NPNNONPK",
+    "BDC|NONNONPK|BDC|NONMONON",
+    "CDC|NONNONON|BDC|NONMQNON",
+    "BDC|NONNONPN|BDC|NONMQNON",
+    "BDC|NPNNONPK|BDC|NONNONON",
+    "CDC|NONNONON|CDC|MONMQNON"
+   ]
+  },
+  {
+   "id": 34,
+   "size": 16,
+   "parent": 27,
+   "known": [],
+   "tiles": [
+    "BDC|NPK|ADC|NON",
+    "CDC|NON|BDC|NON",
+    "BDC|NPN|BDC|NON",
+    "ADC|NONNO|BDC|NONMO",
+    "BDC|NONNO|BDC|NONMQ",
+    "ADC|NPNNO|BDC|NONNO",
+    "BDC|NONNO|CDC|MONMQ",
+    "BDCAD|NON|ADCAD|NON",
+    "ADCAD|NON|ADBAD|NPK",
+    "BDCAD|NON|ADBAD|NPN",
+    "ADCAD|NONMO|ADCAD|NONNO",
+    "ADBAD|NONNO|ADCAD|NONNO",
+    "ADBAD|NONNO|ADBAD|NPNNO",
+    "ADCAD|MONMQ|BDCAD|NONMO",
+    "BDCAD|MONMQ|BDCAD|NONMQ",
+    "ADCAD|NONMQ|BDCAD|NONNO"
+   ]
+  },
+  {
+   "id": 35,
+   "size": 21,
+   "parent": 28,
+   "known": [],
+   "tiles": [
+    "AD|MONON|AD|NONPK",
+    "AD|NONON|AD|NPNPK",
+    "AD|MQNON|BD|NONPK",
+    "BD|MQNON|BD|NONPN",
+    "BDC|NONPK|BDC|NONON",
+    "BDC|NPNPK|BDC|NONPN",
+    "BDC|NONPK|CDC|MONON",
+    "CDC|NONON|CDC|MQNON",
+    "BDC|NONPN|CDC|MQNON",
+    "BD|MONONNON|AD|NONPKNPN",
+    "AD|NONONNON|AD|NPNPKNPK",
+    "BD|NONONNON|AD|NPNPKNPN",
+    "BD|MQNONMON|BD|NONPKNON",
+    "BD|MQNONNON|BD|NONPKNPN",
+    "CDC|NONPKNON|BDC|NONONNON",
+    "BDC|NONPKNPN|BDC|NONONNON",
+    "BDC|NPNPKNPK|BDC|NONPKNON",
+    "BDC|NPNPKNPN|BDC|NONPNNON",
+    "CDC|NONPKNON|CDC|MONONNON",
+    "CDC|NONONNON|CDC|MQNONMON",
+    "CDC|NONPNNON|CDC|MQNONNON"
+   ]
+  },
+  {
+   "id": 36,
+   "size": 22,
+   "parent": 28,
+   "known": [],
+   "tiles": [
+    "AD|MONON|AD|NONPK",
+    "AD|NONON|AD|NPNPK",
+    "AD|MQNON|BD|NONPK",
+    "BDC|NONPK|BDC|NONON",
+    "ADC|NPNPK|BDC|NONPK",
+    "BDC|NPNPK|BDC|NONPN",
+    "BDC|NONPK|CDC|MONON",
+    "CDC|NONON|CDC|MQNON",
+    "BDC|NONPN|CDC|MQNON",
+    "AD|MONMQNON|AD|NONNONPK",
+    "BD|MONMQNON|AD|NONNONPN",
+    "AD|NONMONON|AD|NPKNONPK",
+    "AD|NONNONON|AD|NPKNPNPK",
+    "AD|NONMQNON|AD|NPNNONPK",
+    "BDC|NPKNONPK|ADC|NONNONON",
+    "ADC|NPKNPNPK|ADC|NONNONPK",
+    "BDC|NPKNPNPK|ADC|NONNONPN",
+    "BDC|NONNONPK|BDC|NONMONON",
+    "CDC|NONNONON|BDC|NONMQNON",
+    "BDC|NONNONPN|BDC|NONMQNON",
+    "BDC|NPNNONPK|BDC|NONNONON",
+    "CDC|NONNONON|CDC|MONMQNON"
+   ]
+  },
+  {
+   "id": 37,
+   "size": 15,
+   "parent": 28,
+   "known": [],
+   "tiles": [
+    "CDC|NON|BDC|NON",
+    "CDC|NON|CDC|MON",
+    "BDC|NONPK|BDC|NONON",
+    "BDC|NONPK|CDC|MONON",
+    "CDC|NONON|CDC|MQNON",
+    "BDC|NONPN|CDC|MQNON",
+    "BDCAD|NON|ADCAD|NON",
+    "CDCBD|MON|BDCAD|NON",
+    "BDCBD|NON|BDCAD|NON",
+    "BDCAD|MONON|BDCAD|NONON",
+    "BDCAD|MQNON|BDCBD|NONON",
+    "ADCAD|NONON|BDCAD|NONPK",
+    "BDCAD|NONON|BDCAD|NONPN",
+    "BDCAD|MQNON|CDCBD|MONON",
+    "BDCBD|MQNON|CDCBD|MQNON"
+   ]
+  },
+  {
+   "id": 38,
+   "size": 19,
+   "parent": 29,
+   "known": [],
+   "tiles": [
+    "ADCAD|MO|BDCAD|NO",
+    "ADCAD|MQ|BDCBD|NO",
+    "ADBAD|NO|BDCAD|NO",
+    "BDCAD|NON|ADCAD|NON",
+    "ADCAD|NON|ADBAD|NPK",
+    "BDCAD|NON|ADBAD|NPN",
+    "BDCBD|NON|BDCAD|NON",
+    "ADCADADC|NO|BDCADCDC|NO",
+    "ADCADBDC|NO|BDCBDCDC|NO",
+    "ADBADADC|NO|BDCADBDC|NO",
+    "ADCADBDC|NO|CDCBDCDC|MO",
+    "BDCADBDC|NO|CDCBDCDC|MQ",
+    "BDCADBDC|NPK|ADCADADC|NON",
+    "BDCADCDC|NON|ADCADBDC|NON",
+    "BDCADBDC|NPN|ADCADBDC|NON",
+    "ADCADBDC|NPK|ADBADADC|NPK",
+    "BDCADBDC|NPK|ADBADADC|NPN",
+    "CDCBDCDC|NON|BDCADCDC|NON",
+    "BDCBDCDC|NON|BDCADBDC|NON"
+   ]
+  },
+  {
+   "id": 39,
+   "size": 19,
+   "parent": 31,
+   "known": [],
+   "tiles": [
+    "ADCAD|ON|BDCBD|PK",
+    "BDCAD|ON|BDCBD|PN",
+    "BDCAD|ON|CDCBD|ON",
+    "BDCAD|NON|ADCAD|NON",
+    "CDCBD|MON|BDCAD|NON",
+    "CDCBD|MQN|BDCBD|NON",
+    "BDCBD|NON|BDCAD|NON",
+    "ADCADBDC|PK|BDCBDCDC|PK",
+    "BDCADBDC|PK|BDCBDCDC|PN",
+    "BDCADCDC|ON|CDCBDCEC|ON",
+    "BDCADBDC|PK|CDCBDCDC|ON",
+    "BDCADBDC|PN|CDCBDCEC|ON",
+    "BDCBDCDC|ON|CECBDCEC|ON",
+    "BDCADCDC|NON|ADCADBDC|NON",
+    "CDCBDCDC|NON|BDCADCDC|NON",
+    "CDCBDCEC|NON|BDCBDCDC|NON",
+    "BDCBDCDC|NON|BDCADBDC|NON",
+    "CDCBDCEC|NON|CDCBDCDC|MON",
+    "CECBDCEC|NON|CDCBDCDC|MQN"
+   ]
+  },
+  {
+   "id": 40,
+   "size": 18,
+   "parent": 33,
+   "known": [],
+   "tiles": [
+    "BDC|NONNO|BDC|NONMQ",
+    "BDC|NONNO|CDC|MONMQ",
+    "BDC|NONNONPK|BDC|NONMONON",
+    "CDC|NONNONON|BDC|NONMQNON",
+    "BDC|NONNONPN|BDC|NONMQNON",
+    "BDC|NPNNONPK|BDC|NONNONON",
+    "CDC|NONNONON|CDC|MONMQNON",
+    "ADCAD|NONMO|ADCAD|NONNO",
+    "ADBAD|NONNO|ADCAD|NONNO",
+    "ADCAD|MONMQ|BDCAD|NONMO",
+    "BDCAD|MONMQ|BDCAD|NONMQ",
+    "ADCAD|NONMQ|BDCAD|NONNO",
+    "BDCAD|NONMONON|ADCAD|NONNONON",
+    "ADCAD|NONNONON|ADCAD|NONNONPK",
+    "BDCAD|NONNONON|ADCAD|NONNONPN",
+    "ADCAD|NONNONON|ADBAD|NPNNONPK",
+    "BDCAD|MONMQNON|BDCAD|NONMONON",
+    "BDCAD|NONMQNON|BDCAD|NONNONON"
+   ]
+  },
+  {
+   "id": 41,
+   "size": 18,
+   "parent": 36,
+   "known": [],
+   "tiles": [
+    "BDC|NONPK|BDC|NONON",
+    "BDC|NONPK|CDC|MONON",
+    "CDC|NONON|CDC|MQNON",
+    "BDC|NONPN|CDC|MQNON",
+    "BDC|NONNONPK|BDC|NONMONON",
+    "CDC|NONNONON|BDC|NONMQNON",
+    "BDC|NONNONPN|BDC|NONMQNON",
+    "CDC|NONNONON|CDC|MONMQNON",
+    "BDCAD|MONON|BDCAD|NONON",
+    "BDCAD|MQNON|BDCBD|NONON",
+    "ADCAD|NONON|BDCAD|NONPK",
+    "BDCAD|NONON|BDCAD|NONPN",
+    "BDCAD|NONMONON|ADCAD|NONNONON",
+    "ADCAD|NONNONON|ADCAD|NONNONPK",
+    "BDCAD|NONNONON|ADCAD|NONNONPN",
+    "BDCAD|MONMQNON|BDCAD|NONMONON",
+    "BDCBD|MONMQNON|BDCAD|NONMQNON",
+    "BDCAD|NONMQNON|BDCAD|NONNONON"
+   ]
+  },
+  {
+   "id": 42,
+   "size": 16,
+   "parent": 37,
+   "known": [],
+   "tiles": [
+    "BDCAD|NON|ADCAD|NON",
+    "BDCBD|NON|BDCAD|NON",
+    "BDCAD|MONON|BDCAD|NONON",
+    "BDCAD|MQNON|BDCBD|NONON",
+    "ADCAD|NONON|BDCAD|NONPK",
+    "BDCAD|NONON|BDCAD|NONPN",
+    "BDCADCDC|NON|ADCADBDC|NON",
+    "CDCBDCDC|NON|BDCADCDC|NON",
+    "BDCBDCDC|NON|BDCADBDC|NON",
+    "BDCADBDC|NONPK|BDCADCDC|NONON",
+    "BDCADCDC|NONON|BDCBDCDC|NONON",
+    "BDCADBDC|NONPN|BDCBDCDC|NONON",
+    "ADCADBDC|NONPK|BDCADBDC|NONPK",
+    "BDCADBDC|NONPK|BDCADBDC|NONPN",
+    "BDCADCDC|NONON|CDCBDCDC|MONON",
+    "BDCBDCDC|NONON|CDCBDCDC|MQNON"
+   ]
+  },
+  {
+   "id": 43,
+   "size": 23,
+   "parent": 40,
+   "known": [],
+   "tiles": [
+    "BDC|NONNONPK|BDC|NONMONON",
+    "CDC|NONNONON|BDC|NONMQNON",
+    "BDC|NONNONPN|BDC|NONMQNON",
+    "BDC|NPNNONPK|BDC|NONNONON",
+    "BDCAD|NONMONON|ADCAD|NONNONON",
+    "ADCAD|NONNONON|ADCAD|NONNONPK",
+    "BDCAD|NONNONON|ADCAD|NONNONPN",
+    "ADCAD|NONNONON|ADBAD|NPNNONPK",
+    "BDCAD|NONMQNON|BDCAD|NONNONON",
+    "BDC|NONNONPKNONNO|BDC|NONMONONNONMQ",
+    "BDC|NONNONONNONNO|BDC|NONMQNONMONMQ",
+    "BDC|NONNONPNNONNO|BDC|NONMQNONNONMQ",
+    "BDC|NPNNONPKNONNO|BDC|NONNONONNONMQ",
+    "BDC|NONNONONNONNO|CDC|MONMQNONMONMQ",
+    "ADCAD|NONMONONNONMQ|ADCAD|NONNONONNONNO",
+    "ADCAD|NONNONONNONMO|ADCAD|NONNONPKNONNO",
+    "ADBAD|NONNONONNONNO|ADCAD|NONNONPKNONNO",
+    "ADCAD|NONNONONNONMQ|ADCAD|NONNONPNNONNO",
+    "ADBAD|NONNONONNONNO|ADBAD|NPNNONPKNONNO",
+    "BDCAD|MONMQNONMONMQ|BDCAD|NONMONONNONMQ",
+    "ADCAD|NONMQNONMONMQ|BDCAD|NONNONONNONMO",
+    "BDCAD|NONMQNONMONMQ|BDCAD|NONNONONNONMQ",
+    "ADCAD|NONMQNONNONMQ|BDCAD|NONNONONNONNO"
+   ]
+  },
+  {
+   "id": 44,
+   "size": 21,
+   "parent": 40,
+   "known": [],
+   "tiles": [
+    "BDC|NONNONPK|BDC|NONMONON",
+    "CDC|NONNONON|BDC|NONMQNON",
+    "BDC|NONNONPN|BDC|NONMQNON",
+    "CDC|NONNONON|CDC|MONMQNON",
+    "BDCAD|NONMONON|ADCAD|NONNONON",
+    "ADCAD|NONNONON|ADCAD|NONNONPK",
+    "BDCAD|NONNONON|ADCAD|NONNONPN",
+    "BDCAD|MONMQNON|BDCAD|NONMONON",
+    "BDCAD|NONMQNON|BDCAD|NONNONON",
+    "BDC|NONNONONNONPK|BDC|NONMQNONMONON",
+    "BDC|NONNONPNNONPK|BDC|NONMQNONNONON",
+    "BDC|NONNONONNONPK|CDC|MONMQNONMONON",
+    "CDC|NONNONONNONON|CDC|MONMQNONMQNON",
+    "BDC|NONNONONNONPN|CDC|MONMQNONMQNON",
+    "ADCAD|NONMONONNONON|ADCAD|NONNONONNONPK",
+    "ADCAD|NONNONONNONON|ADCAD|NONNONPNNONPK",
+    "BDCAD|MONMQNONMONON|BDCAD|NONMONONNONON",
+    "BDCAD|MONMQNONMQNON|BDCAD|NONMQNONNONON",
+    "BDCAD|NONMQNONMONON|BDCAD|NONNONONNONON",
+    "ADCAD|NONMQNONNONON|BDCAD|NONNONONNONPK",
+    "BDCAD|NONMQNONNONON|BDCAD|NONNONONNONPN"
+   ]
+  },
+  {
+   "id": 45,
+   "size": 19,
+   "parent": 42,
+   "known": [],
+   "tiles": [
+    "CDCBDCDC|NON|BDCADCDC|NON",
+    "BDCBDCDC|NON|BDCADBDC|NON",
+    "BDCADBDC|NONPK|BDCADCDC|NONON",
+    "BDCADCDC|NONON|BDCBDCDC|NONON",
+    "BDCADBDC|NONPN|BDCBDCDC|NONON",
+    "BDCADCDC|NONON|CDCBDCDC|MONON",
+    "BDCBDCDC|NONON|CDCBDCDC|MQNON",
+    "BDCADCDCBDCAD|NON|ADCADBDCADCAD|NON",
+    "CDCBDCDCBDCBD|NON|BDCADCDCBDCAD|NON",
+    "BDCBDCDCBDCAD|NON|BDCADBDCADCAD|NON",
+    "BDCBDCDCBDCBD|NON|BDCADBDCBDCAD|NON",
+    "BDCADBDCADCAD|NONON|BDCADCDCBDCAD|NONON",
+    "BDCADCDCBDCAD|MONON|BDCBDCDCBDCAD|NONON",
+    "BDCADCDCBDCAD|MQNON|BDCBDCDCBDCBD|NONON",
+    "BDCADBDCBDCAD|NONON|BDCBDCDCBDCAD|NONON",
+    "ADCADBDCADCAD|NONON|BDCADBDCBDCAD|NONPK",
+    "BDCADBDCADCAD|NONON|BDCADBDCBDCAD|NONPN",
+    "BDCADCDCBDCAD|MQNON|CDCBDCDCBDCBD|MONON",
+    "BDCBDCDCBDCAD|MQNON|CDCBDCDCBDCBD|MQNON"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": 0,
+   "target": 1,
+   "label": "e1 r2 |M|=6 right",
+   "kind": "new"
+  },
+  {
+   "source": 0,
+   "target": 2,
+   "label": "e1 r2 |M|=6 left",
+   "kind": "new"
+  },
+  {
+   "source": 0,
+   "target": 3,
+   "label": "e2 r1 |M|=5 right",
+   "kind": "new"
+  },
+  {
+   "source": 0,
+   "target": 0,
+   "label": "e2 r1 |M|=5 left",
+   "kind": "loop (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 1,
+   "target": 4,
+   "label": "e1 r3 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 1,
+   "target": 5,
+   "label": "e1 r3 |M|=7 left",
+   "kind": "new"
+  },
+  {
+   "source": 1,
+   "target": 6,
+   "label": "e2 r1 |M|=5 right",
+   "kind": "new"
+  },
+  {
+   "source": 1,
+   "target": 0,
+   "label": "e2 r1 |M|=5 left",
+   "kind": "loop (up to isometry)",
+   "sym": [
+    "rot180"
+   ]
+  },
+  {
+   "source": 2,
+   "target": 7,
+   "label": "e1 r3 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 2,
+   "target": 8,
+   "label": "e1 r3 |M|=7 left",
+   "kind": "new"
+  },
+  {
+   "source": 2,
+   "target": 9,
+   "label": "e2 r1 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 2,
+   "target": 3,
+   "label": "e2 r1 |M|=7 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 3,
+   "target": 6,
+   "label": "e1 r1 |M|=7 right",
+   "kind": "merge"
+  },
+  {
+   "source": 3,
+   "target": 9,
+   "label": "e1 r1 |M|=7 left",
+   "kind": "merge"
+  },
+  {
+   "source": 3,
+   "target": 10,
+   "label": "e2 r2 |M|=6 right",
+   "kind": "new"
+  },
+  {
+   "source": 3,
+   "target": 11,
+   "label": "e2 r2 |M|=6 left",
+   "kind": "new"
+  },
+  {
+   "source": 4,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 4,
+   "target": 12,
+   "label": "e2 r1 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 4,
+   "target": 2,
+   "label": "e2 r1 |M|=7 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot180"
+   ]
+  },
+  {
+   "source": 5,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 5,
+   "target": 13,
+   "label": "e2 r1 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 5,
+   "target": 1,
+   "label": "e2 r1 |M|=7 left",
+   "kind": "loop (up to isometry)",
+   "sym": [
+    "rot180"
+   ]
+  },
+  {
+   "source": 6,
+   "target": 12,
+   "label": "e1 r2 |M|=6 right",
+   "kind": "merge"
+  },
+  {
+   "source": 6,
+   "target": 13,
+   "label": "e1 r2 |M|=6 left",
+   "kind": "merge"
+  },
+  {
+   "source": 6,
+   "target": 14,
+   "label": "e2 r1 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 6,
+   "target": 0,
+   "label": "e2 r1 |M|=7 left",
+   "kind": "loop (up to isometry)",
+   "sym": [
+    "rot270"
+   ]
+  },
+  {
+   "source": 7,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 7,
+   "target": 1,
+   "label": "e2 r1 |M|=9 right",
+   "kind": "merge"
+  },
+  {
+   "source": 7,
+   "target": 11,
+   "label": "e2 r1 |M|=9 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot90",
+    "rot270"
+   ]
+  },
+  {
+   "source": 8,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 8,
+   "target": 15,
+   "label": "e2 r1 |M|=8 right",
+   "kind": "new"
+  },
+  {
+   "source": 8,
+   "target": 10,
+   "label": "e2 r1 |M|=8 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 9,
+   "target": 1,
+   "label": "e1 r2 |M|=5 right",
+   "kind": "merge"
+  },
+  {
+   "source": 9,
+   "target": 15,
+   "label": "e1 r2 |M|=5 left",
+   "kind": "merge"
+  },
+  {
+   "source": 9,
+   "target": 16,
+   "label": "e2 r1 |M|=4 right",
+   "kind": "new"
+  },
+  {
+   "source": 9,
+   "target": 0,
+   "label": "e2 r1 |M|=4 left",
+   "kind": "loop (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 10,
+   "target": 14,
+   "label": "e1 r1 |M|=8 right",
+   "kind": "merge"
+  },
+  {
+   "source": 10,
+   "target": 16,
+   "label": "e1 r1 |M|=8 left",
+   "kind": "merge"
+  },
+  {
+   "source": 10,
+   "target": 17,
+   "label": "e2 r3 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 10,
+   "target": 7,
+   "label": "e2 r3 |M|=7 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 11,
+   "target": 0,
+   "label": "e1 r1 |M|=7 right",
+   "kind": "loop (up to isometry)",
+   "sym": [
+    "rot270"
+   ]
+  },
+  {
+   "source": 11,
+   "target": 0,
+   "label": "e1 r1 |M|=7 left",
+   "kind": "loop (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 11,
+   "target": 18,
+   "label": "e2 r3 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 11,
+   "target": 18,
+   "label": "e2 r3 |M|=7 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot180"
+   ]
+  },
+  {
+   "source": 12,
+   "target": 19,
+   "label": "e1 r3 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 12,
+   "target": 20,
+   "label": "e1 r3 |M|=7 left",
+   "kind": "new"
+  },
+  {
+   "source": 12,
+   "target": 21,
+   "label": "e2 r1 |M|=6 right",
+   "kind": "new"
+  },
+  {
+   "source": 12,
+   "target": 3,
+   "label": "e2 r1 |M|=6 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot270"
+   ]
+  },
+  {
+   "source": 13,
+   "target": 22,
+   "label": "e1 r3 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 13,
+   "target": 23,
+   "label": "e1 r3 |M|=7 left",
+   "kind": "new"
+  },
+  {
+   "source": 13,
+   "target": 9,
+   "label": "e2 r1 |M|=9 right",
+   "kind": "merge"
+  },
+  {
+   "source": 13,
+   "target": 0,
+   "label": "e2 r1 |M|=9 left",
+   "kind": "loop"
+  },
+  {
+   "source": 14,
+   "target": 21,
+   "label": "e1 r1 |M|=6 right",
+   "kind": "merge"
+  },
+  {
+   "source": 14,
+   "target": 9,
+   "label": "e1 r1 |M|=6 left",
+   "kind": "merge"
+  },
+  {
+   "source": 14,
+   "target": 24,
+   "label": "e2 r2 |M|=5 right",
+   "kind": "new"
+  },
+  {
+   "source": 14,
+   "target": 11,
+   "label": "e2 r2 |M|=5 left",
+   "kind": "merge"
+  },
+  {
+   "source": 15,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 15,
+   "target": 25,
+   "label": "e2 r1 |M|=6 right",
+   "kind": "new"
+  },
+  {
+   "source": 15,
+   "target": 3,
+   "label": "e2 r1 |M|=6 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 16,
+   "target": 6,
+   "label": "e1 r1 |M|=6 right",
+   "kind": "merge"
+  },
+  {
+   "source": 16,
+   "target": 25,
+   "label": "e1 r1 |M|=6 left",
+   "kind": "merge"
+  },
+  {
+   "source": 16,
+   "target": 26,
+   "label": "e2 r2 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 16,
+   "target": 1,
+   "label": "e2 r2 |M|=7 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 17,
+   "target": 24,
+   "label": "e1 r1 |M|=10 right",
+   "kind": "merge"
+  },
+  {
+   "source": 17,
+   "target": 26,
+   "label": "e1 r1 |M|=10 left",
+   "kind": "merge"
+  },
+  {
+   "source": 17,
+   "target": null,
+   "label": "e2",
+   "kind": "no markers"
+  },
+  {
+   "source": 18,
+   "target": 2,
+   "label": "e1 r1 |M|=9 right",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot270"
+   ]
+  },
+  {
+   "source": 18,
+   "target": 1,
+   "label": "e1 r1 |M|=9 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 18,
+   "target": null,
+   "label": "e2",
+   "kind": "no markers"
+  },
+  {
+   "source": 19,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 19,
+   "target": 27,
+   "label": "e2 r1 |M|=9 right",
+   "kind": "new"
+  },
+  {
+   "source": 19,
+   "target": 10,
+   "label": "e2 r1 |M|=9 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot270"
+   ]
+  },
+  {
+   "source": 20,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 20,
+   "target": 28,
+   "label": "e2 r1 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 20,
+   "target": 11,
+   "label": "e2 r1 |M|=7 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot90",
+    "rot270"
+   ]
+  },
+  {
+   "source": 21,
+   "target": 27,
+   "label": "e1 r2 |M|=7 right",
+   "kind": "merge"
+  },
+  {
+   "source": 21,
+   "target": 28,
+   "label": "e1 r2 |M|=7 left",
+   "kind": "merge"
+  },
+  {
+   "source": 21,
+   "target": 29,
+   "label": "e2 r1 |M|=6 right",
+   "kind": "new"
+  },
+  {
+   "source": 21,
+   "target": 0,
+   "label": "e2 r1 |M|=6 left",
+   "kind": "loop (up to isometry)",
+   "sym": [
+    "rot270"
+   ]
+  },
+  {
+   "source": 22,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 22,
+   "target": 1,
+   "label": "e2 r1 |M|=11 right",
+   "kind": "loop"
+  },
+  {
+   "source": 22,
+   "target": 1,
+   "label": "e2 r1 |M|=11 left",
+   "kind": "loop"
+  },
+  {
+   "source": 23,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 23,
+   "target": 15,
+   "label": "e2 r1 |M|=10 right",
+   "kind": "merge"
+  },
+  {
+   "source": 23,
+   "target": 2,
+   "label": "e2 r1 |M|=10 left",
+   "kind": "merge"
+  },
+  {
+   "source": 24,
+   "target": 29,
+   "label": "e1 r1 |M|=7 right",
+   "kind": "merge"
+  },
+  {
+   "source": 24,
+   "target": 16,
+   "label": "e1 r1 |M|=7 left",
+   "kind": "merge"
+  },
+  {
+   "source": 24,
+   "target": null,
+   "label": "e2",
+   "kind": "no markers"
+  },
+  {
+   "source": 25,
+   "target": 28,
+   "label": "e1 r2 |M|=7 right",
+   "kind": "merge"
+  },
+  {
+   "source": 25,
+   "target": 30,
+   "label": "e1 r2 |M|=7 left",
+   "kind": "new"
+  },
+  {
+   "source": 25,
+   "target": 31,
+   "label": "e2 r1 |M|=6 right",
+   "kind": "new"
+  },
+  {
+   "source": 25,
+   "target": 6,
+   "label": "e2 r1 |M|=6 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 26,
+   "target": 14,
+   "label": "e1 r1 |M|=7 right",
+   "kind": "merge"
+  },
+  {
+   "source": 26,
+   "target": 31,
+   "label": "e1 r1 |M|=7 left",
+   "kind": "merge"
+  },
+  {
+   "source": 26,
+   "target": 32,
+   "label": "e2 r3 |M|=6 right",
+   "kind": "new"
+  },
+  {
+   "source": 26,
+   "target": 7,
+   "label": "e2 r3 |M|=6 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 27,
+   "target": 33,
+   "label": "e1 r3 |M|=6 right",
+   "kind": "new"
+  },
+  {
+   "source": 27,
+   "target": 20,
+   "label": "e1 r3 |M|=6 left",
+   "kind": "merge"
+  },
+  {
+   "source": 27,
+   "target": 34,
+   "label": "e2 r1 |M|=5 right",
+   "kind": "new"
+  },
+  {
+   "source": 27,
+   "target": 3,
+   "label": "e2 r1 |M|=5 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot270"
+   ]
+  },
+  {
+   "source": 28,
+   "target": 35,
+   "label": "e1 r3 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 28,
+   "target": 36,
+   "label": "e1 r3 |M|=7 left",
+   "kind": "new"
+  },
+  {
+   "source": 28,
+   "target": 37,
+   "label": "e2 r1 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 28,
+   "target": 0,
+   "label": "e2 r1 |M|=7 left",
+   "kind": "loop"
+  },
+  {
+   "source": 29,
+   "target": 34,
+   "label": "e1 r1 |M|=8 right",
+   "kind": "merge"
+  },
+  {
+   "source": 29,
+   "target": 37,
+   "label": "e1 r1 |M|=8 left",
+   "kind": "merge"
+  },
+  {
+   "source": 29,
+   "target": 38,
+   "label": "e2 r2 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 29,
+   "target": 13,
+   "label": "e2 r2 |M|=7 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot270"
+   ]
+  },
+  {
+   "source": 30,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 30,
+   "target": 25,
+   "label": "e2 r1 |M|=7 right",
+   "kind": "loop"
+  },
+  {
+   "source": 30,
+   "target": 14,
+   "label": "e2 r1 |M|=7 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 31,
+   "target": 37,
+   "label": "e1 r1 |M|=7 right",
+   "kind": "merge"
+  },
+  {
+   "source": 31,
+   "target": 25,
+   "label": "e1 r1 |M|=7 left",
+   "kind": "loop"
+  },
+  {
+   "source": 31,
+   "target": 39,
+   "label": "e2 r2 |M|=6 right",
+   "kind": "new"
+  },
+  {
+   "source": 31,
+   "target": 1,
+   "label": "e2 r2 |M|=6 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 32,
+   "target": 24,
+   "label": "e1 r1 |M|=9 right",
+   "kind": "merge"
+  },
+  {
+   "source": 32,
+   "target": 39,
+   "label": "e1 r1 |M|=9 left",
+   "kind": "merge"
+  },
+  {
+   "source": 32,
+   "target": null,
+   "label": "e2",
+   "kind": "no markers"
+  },
+  {
+   "source": 33,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 33,
+   "target": 40,
+   "label": "e2 r1 |M|=8 right",
+   "kind": "new"
+  },
+  {
+   "source": 33,
+   "target": 10,
+   "label": "e2 r1 |M|=8 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot270"
+   ]
+  },
+  {
+   "source": 34,
+   "target": 40,
+   "label": "e1 r2 |M|=6 right",
+   "kind": "merge"
+  },
+  {
+   "source": 34,
+   "target": 28,
+   "label": "e1 r2 |M|=6 left",
+   "kind": "merge"
+  },
+  {
+   "source": 34,
+   "target": 29,
+   "label": "e2 r1 |M|=7 right",
+   "kind": "merge"
+  },
+  {
+   "source": 34,
+   "target": 9,
+   "label": "e2 r1 |M|=7 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot270"
+   ]
+  },
+  {
+   "source": 35,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 35,
+   "target": 12,
+   "label": "e2 r1 |M|=9 right",
+   "kind": "loop"
+  },
+  {
+   "source": 35,
+   "target": 1,
+   "label": "e2 r1 |M|=9 left",
+   "kind": "loop"
+  },
+  {
+   "source": 36,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 36,
+   "target": 41,
+   "label": "e2 r1 |M|=8 right",
+   "kind": "new"
+  },
+  {
+   "source": 36,
+   "target": 2,
+   "label": "e2 r1 |M|=8 left",
+   "kind": "merge"
+  },
+  {
+   "source": 37,
+   "target": 12,
+   "label": "e1 r2 |M|=5 right",
+   "kind": "loop"
+  },
+  {
+   "source": 37,
+   "target": 41,
+   "label": "e1 r2 |M|=5 left",
+   "kind": "merge"
+  },
+  {
+   "source": 37,
+   "target": 42,
+   "label": "e2 r1 |M|=6 right",
+   "kind": "new"
+  },
+  {
+   "source": 37,
+   "target": 0,
+   "label": "e2 r1 |M|=6 left",
+   "kind": "loop (up to isometry)",
+   "sym": [
+    "rot270"
+   ]
+  },
+  {
+   "source": 38,
+   "target": 29,
+   "label": "e1 r1 |M|=8 right",
+   "kind": "loop"
+  },
+  {
+   "source": 38,
+   "target": 42,
+   "label": "e1 r1 |M|=8 left",
+   "kind": "merge"
+  },
+  {
+   "source": 38,
+   "target": null,
+   "label": "e2",
+   "kind": "no markers"
+  },
+  {
+   "source": 39,
+   "target": 42,
+   "label": "e1 r1 |M|=9 right",
+   "kind": "merge"
+  },
+  {
+   "source": 39,
+   "target": 31,
+   "label": "e1 r1 |M|=9 left",
+   "kind": "loop"
+  },
+  {
+   "source": 39,
+   "target": null,
+   "label": "e2",
+   "kind": "no markers"
+  },
+  {
+   "source": 40,
+   "target": 43,
+   "label": "e1 r3 |M|=7 right",
+   "kind": "new"
+  },
+  {
+   "source": 40,
+   "target": 44,
+   "label": "e1 r3 |M|=7 left",
+   "kind": "new"
+  },
+  {
+   "source": 40,
+   "target": 34,
+   "label": "e2 r1 |M|=7 right",
+   "kind": "merge"
+  },
+  {
+   "source": 40,
+   "target": 16,
+   "label": "e2 r1 |M|=7 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot270"
+   ]
+  },
+  {
+   "source": 41,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 41,
+   "target": 25,
+   "label": "e2 r1 |M|=8 right",
+   "kind": "merge"
+  },
+  {
+   "source": 41,
+   "target": 0,
+   "label": "e2 r1 |M|=8 left",
+   "kind": "loop"
+  },
+  {
+   "source": 42,
+   "target": 21,
+   "label": "e1 r1 |M|=5 right",
+   "kind": "merge"
+  },
+  {
+   "source": 42,
+   "target": 25,
+   "label": "e1 r1 |M|=5 left",
+   "kind": "merge"
+  },
+  {
+   "source": 42,
+   "target": 45,
+   "label": "e2 r2 |M|=6 right",
+   "kind": "new"
+  },
+  {
+   "source": 42,
+   "target": 1,
+   "label": "e2 r2 |M|=6 left",
+   "kind": "loop (up to isometry)",
+   "sym": [
+    "rot90"
+   ]
+  },
+  {
+   "source": 43,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 43,
+   "target": 40,
+   "label": "e2 r1 |M|=9 right",
+   "kind": "loop"
+  },
+  {
+   "source": 43,
+   "target": 26,
+   "label": "e2 r1 |M|=9 left",
+   "kind": "merge (up to isometry)",
+   "sym": [
+    "rot270"
+   ]
+  },
+  {
+   "source": 44,
+   "target": null,
+   "label": "e1",
+   "kind": "no markers"
+  },
+  {
+   "source": 44,
+   "target": 28,
+   "label": "e2 r1 |M|=9 right",
+   "kind": "merge"
+  },
+  {
+   "source": 44,
+   "target": 1,
+   "label": "e2 r1 |M|=9 left",
+   "kind": "loop"
+  },
+  {
+   "source": 45,
+   "target": 29,
+   "label": "e1 r1 |M|=6 right",
+   "kind": "merge"
+  },
+  {
+   "source": 45,
+   "target": 31,
+   "label": "e1 r1 |M|=6 left",
+   "kind": "merge"
+  },
+  {
+   "source": 45,
+   "target": null,
+   "label": "e2",
+   "kind": "no markers"
+  }
+ ]
+}
