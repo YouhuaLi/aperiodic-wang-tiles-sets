@@ -1,7 +1,7 @@
 # Small aperiodic Wang tile sets
 
 SageMath scripts that verify aperiodicity (or self-similarity) of small sets
-of Wang tiles, 11 to 14 tiles, by marker desubstitution (Labbé's
+of Wang tiles (11 to 14 tiles, and a 24-tile set for the silver ratio) by marker desubstitution (Labbé's
 FindMarkers / FindSubstitution). Each script states the claim and the
 argument in its docstring and checks every step with assertions.
 
@@ -19,6 +19,8 @@ Requirements: [SageMath](https://www.sagemath.org/) with Labbé's
 | | `culik_to_kari.sage` | Culik's 13 tiles desubstitute in one step to Kari's 14 tiles (reflected) |
 | `14/` | `14a.sage`, `14b.sage` | 14a and 14b are self-similar (Fibonacci-sized blocks, area growth φ⁴) |
 | | `14a_tree.sage`, `14a_closure.sage` | the desubstitution tree and closure of 14a; `14a_closure.json` |
+| `24/` | `silver24.sage` | a 24-tile set: four desubstitutions lead to Labbé's 25 metallic mean tiles T2 for the silver ratio (arXiv:2312.03652), so it is aperiodic |
+| `paper/` | `culik_kari.tex` | draft note: Culik 13 is one desubstitution of Kari 14 (reflected); build with `make` (pdflatex + sagetex) |
 
 Graphical demos of these sets (tiles, desubstitution chains, patches) are at
 https://dalaoli.dev/en/wang-tiles/.

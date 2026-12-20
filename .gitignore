@@ -1,1 +1,6 @@
 *.sage.py
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.sagetex.*
+paper/*.pdf
