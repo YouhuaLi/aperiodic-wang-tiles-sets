@@ -1,6 +1,6 @@
 *.sage.py
+.DS_Store
 paper/*.aux
 paper/*.log
 paper/*.out
 paper/*.sagetex.*
-paper/*.pdf
