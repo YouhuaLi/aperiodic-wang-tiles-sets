@@ -1,0 +1,288 @@
+% Culik's 13 Wang tiles desubstitute in one step to Kari's 14 Wang tiles.
+%
+% Build (sagetex runs the Sage code of the sagecommandline environments):
+%   pdflatex culik_kari
+%   sage culik_kari.sagetex.sage
+%   pdflatex culik_kari
+% or simply `make`.  The figure fig_omega.tex is produced by make_figure.sage.
+\documentclass[11pt]{amsart}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{tikz}
+\usepackage{sagetex}      % provides sagesilent and sagecommandline
+\usepackage[colorlinks=true,allcolors=blue!60!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Culik}{\mathcal{U}}          % Culik's 13 tiles
+\newcommand{\Kari}{\mathcal{K}}           % Kari's 14 tiles
+\newcommand{\Karir}{\widehat{\mathcal{K}}} % Kari's 14 tiles reflected
+\newcommand{\Omegaset}[1]{\Omega_{#1}}    % Wang shift
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+
+\title{From Kari's 14 Wang tiles to Culik's 13 by substitution}
+\author{Youhua Li}
+\address{Independent researcher, Coquitlam, BC, Canada. MSc student in mathematics at The Open University, UK.}
+\email{liyouhua@gmail.com}
+\date{}
+
+
+\begin{document}
+\begin{abstract}
+We obtain Culik's aperiodic set of 13 Wang tiles by reflecting Kari's
+aperiodic set of 14 Wang tiles in a horizontal line and applying a single
+substitution. Each of the ten
+$\times\frac23$ tiles becomes a vertical domino (a $\times\frac12$ tile above
+a $\times 3$ tile), and each of the four $\times 2$ tiles becomes a single
+$\times\frac12$ tile. Using Labb\'e's markers and a short SageMath computation,
+we prove that every Culik tiling is, up to a shift, the image of a unique
+tiling by Kari's reflected tiles.
+\end{abstract}
+\maketitle
+
+%======================================================================
+\section{Introduction}
+%======================================================================
+
+A \emph{Wang tile} is a unit square with coloured edges. A \emph{tiling} by a
+finite set $T$ of Wang tiles is a map $\Z^2\to T$ such that adjacent tiles
+have the same colour on their common edge. We write $\Omegaset{T}$ for the set
+of tilings by~$T$. The set $T$ is \emph{aperiodic} if
+$\Omegaset{T}\neq\varnothing$ and no tiling in $\Omegaset{T}$ has a nonzero
+period.
+
+In 1996, Kari~\cite{kari_small_1996} found an aperiodic set $\Kari$ of 14 Wang
+tiles. In the same volume, Culik~\cite{culik_aperiodic_1996} adapted Kari's
+construction to obtain an aperiodic set $\Culik$ of 13 tiles. Both sets use
+\emph{multiplication tiles}. A tile with colours $w,n,s,e$ (left, top, bottom,
+right) belongs to a row with multiplier $q$ if
+\begin{equation}\label{eq:mult}
+  q\,n + w = s + e .
+\end{equation}
+When we read a tiling from top to bottom, each row multiplies the real number
+encoded by the row above (the mean of the digits $n$) by $q$.
+Kari's set uses $q\in\{2,\frac23\}$, and Culik's set uses $q\in\{3,\frac12\}$
+(Table~\ref{tab:tiles}). Since $3\cdot\frac12=\frac32=(\frac23)^{-1}$, a
+$\times\frac12$ row followed by a $\times3$ row in a Culik tiling should
+correspond to a $\times\frac23$ row read upwards in a Kari tiling. Likewise,
+a single $\times\frac12$ row should correspond to a $\times2$ row read
+upwards. We make this correspondence precise below.
+
+\begin{theorem}\label{thm:main}
+Let $\Karir$ be the set obtained by reflecting Kari's 14 tiles in a horizontal
+line. The $2$-dimensional morphism $\omega\colon\Karir\to\Culik^{*}$ shown
+in Figure~\ref{fig:omega} maps each of the ten $\times\frac23$ tiles to a
+vertical domino (a $\times\frac12$ tile above a $\times3$ tile) and each of
+the four $\times2$ tiles to a single $\times\frac12$ tile. We have
+\[
+  \Omegaset{\Culik} = \overline{\omega(\Omegaset{\Karir})}^{\sigma},
+\]
+where the right-hand side denotes the closure under shifts.
+Moreover, every $x\in\Omegaset{\Culik}$ is, up to a shift, equal to
+$\omega(t)$ for a unique $t\in\Omegaset{\Karir}$.
+\end{theorem}
+
+\begin{corollary}
+$\Culik$ is aperiodic if and only if $\Kari$ is aperiodic. In particular,
+the aperiodicity of Culik's set follows from that of Kari's set.
+\end{corollary}
+
+
+\begin{figure}[ht]
+\centering
+% Vertical offset, fill colour, then the four labels in (w,n,s,e) order.
+\newcommand{\omegatile}[6]{%
+  \begin{scope}[yshift=#1cm]
+    \draw[fill=#2] (-.5,-.5) rectangle (.5,.5);
+    \node at (-.26,0) {$\scriptstyle #3$};
+    \node at (0,.29)  {$\scriptstyle #4$};
+    \node at (0,-.29) {$\scriptstyle #5$};
+    \node at (.26,0)  {$\scriptstyle #6$};
+  \end{scope}}
+\newcommand{\omegamap}[6]{%
+  \begin{tikzpicture}[inner sep=0pt]
+    \begin{scope}[xshift=-1.6cm]
+      \omegatile{0}{#1}{#2}{#3}{#4}{#5}
+    \end{scope}
+    \draw[->] (-1.04,0) -- node[above=1pt] {$\scriptstyle r$} (-.56,0);
+    \omegatile{0}{#1}{#2}{#4}{#3}{#5}
+    \draw[->] (.56,0) -- node[above=1pt] {$\scriptstyle\omega$} (1.04,0);
+    \begin{scope}[xshift=1.6cm]
+      #6
+    \end{scope}
+  \end{tikzpicture}}
+\resizebox{\textwidth}{!}{\input{fig_omega.tex}}
+\caption{Each group starts with a tile from Kari's layout
+\cite[Fig.~1]{kari_small_1996} (grey $\times2$, green $\times\frac23$).
+The reflection $r$ swaps the top and bottom digits and preserves both
+carries. The morphism $\omega\colon\Karir\to\Culik^*$ maps
+the reflected tile to one or two Culik tiles
+\cite[Fig.~5]{culik_aperiodic_1996} (orange $\times\frac12$, blue $\times3$).
+On vertical edges, $0'$ marks the zero carry of green and orange tiles.
+On horizontal edges, it denotes Culik's second zero digit.}
+\label{fig:omega}
+\end{figure}
+
+%======================================================================
+\section{Markers and desubstitution}
+%======================================================================
+
+We use the method of Labb\'e~\cite{labbe_three-characterizations_2020} as
+implemented in the SageMath~\cite{sagemath} package \texttt{slabbe}~\cite{slabbe}.
+We recall only the result we need.
+
+\begin{definition}
+A subset $M\subseteq T$ is a set of \emph{markers in the direction $e_2$} if,
+for every tiling $x\in\Omegaset{T}$, the positions occupied by tiles in $M$
+form a nonempty union of horizontal rows $\Z\times P$ with
+$P\cap(P+1)=\varnothing$. Thus no two marker rows are adjacent.
+\end{definition}
+
+If $M$ is a set of markers in the direction $e_2$, then there exist a set
+$T'$ of Wang tiles and a $2$-dimensional morphism $\omega\colon T'\to T^*$
+that is recognizable and onto up to a shift~\cite[Theorem 3.13]{labbe_three-characterizations_2020}.
+In our case, each tile of $T'$ is either a marker merged with the tile above
+it or a single non-marker tile.
+
+%======================================================================
+\section{Proof of Theorem~\ref{thm:main}}
+%======================================================================
+
+% Tile data, loaded silently (same data as ../13/culik_to_kari.sage)
+\begin{sagesilent}
+load('culik_kari_tiles.sage')
+#DL = "dancing_links"
+\end{sagesilent}
+
+Following the convention used in \texttt{slabbe}, we encode each tile
+$(w,n,s,e)$ in Table~\ref{tab:tiles} as the tuple $(e,n,w,s)$.
+We encode a carry $c$ in a $\times q$ row as the string \texttt{q:c} and
+Culik's digit $0'$ as \texttt{z}. We denote the sets $\Culik$, $\Kari$ and
+$\Karir$ by \texttt{U}, \texttt{K} and \texttt{K\_reflected}, respectively.
+We use the \texttt{dancing\_links} solver.
+See~\cite{youhuali_github} for the full code and data.
+
+The six $\times3$ tiles (indices $0$--$5$) are markers in the direction $e_2$:
+\begin{sagecommandline}
+sage: U.find_markers(i=2, radius=1, solver="dancing_links")
+\end{sagecommandline}
+Every tiling contains at least one marker because the seven $\times\frac12$
+tiles alone cannot tile a $4\times4$ square:
+\begin{sagecommandline}
+sage: half = WangTileSet([U[k] for k in range(6, 13)])
+sage: half.solver(4, 4).has_solution(solver="dancing_links")
+\end{sagecommandline}
+Desubstitution merges each marker with the tile above it and yields a set
+of 14 tiles:
+\begin{sagecommandline}
+sage: M = [0, 1, 2, 3, 4, 5]
+sage: V, omega = U.find_substitution(M, i=2, radius=1, side="left", solver="dancing_links")
+sage: omega
+\end{sagecommandline}
+Up to a renaming of the colours, $V$ coincides with $\Karir$ but differs from $\Kari$:
+\begin{sagecommandline}
+sage: V.is_equivalent(K_reflected), V.is_equivalent(K)
+sage: V.is_equivalent_up_to_isometry(K)
+\end{sagecommandline}
+To obtain the morphism in Theorem~\ref{thm:main}, we compose $\omega$ with
+the bijection $\Karir\to V$ returned by \texttt{is\_equivalent} when
+\texttt{certificate=True}. This proves the theorem.
+\qed
+
+%======================================================================
+\section{Remarks}
+%======================================================================
+
+\begin{remark}[A direct proof of the equivalence]
+Let a $\times\frac12$ tile $(w_a,n_a,s_a,e_a)$ lie above a $\times3$ tile
+$(w_b,n_b,s_b,e_b)$, so $s_a=n_b$. Adding three times~\eqref{eq:mult} for the
+top tile to~\eqref{eq:mult} for the bottom tile gives
+$\frac32 n_a + C_w = s_b + C_e$ with $C_w=3w_a+w_b$ and $C_e=3e_a+e_b$.
+Multiplying both sides by $-\frac23$ and rearranging gives
+\[
+  \tfrac23\, s_b + c_w = n_a + c_e, \qquad c=-\tfrac23\,C,
+\]
+which is~\eqref{eq:mult} for $q=\frac23$ with the top and bottom digits exchanged.
+Likewise, multiplying the carries of a single $\times\frac12$ tile by $-2$
+gives an upside-down $\times2$ tile. The certificate returned by
+\texttt{is\_equivalent} gives exactly this renaming of the colours.
+The carries $c$ of the dominoes are Kari's
+carries $-\frac13,0,\frac13,\frac23$, and those of the single tiles are $0,-1$.
+\end{remark}
+
+\begin{remark}[Culik's second zero]
+Culik's digit $0$ occurs only on edges shared by a $\times\frac12$ row and the
+$\times3$ row below it, and hence only inside dominoes. His second zero,
+$0'$, corresponds to Kari's digit $0$. Culik's use of two distinct zeros
+makes the $\times3$ rows recognizable.
+\end{remark}
+
+%----------------------------------------------------------------------
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{c|c|l}
+set & $q$ & tiles $(w,n,s,e)$ \\ \hline
+$\Culik$ & $3$ &
+  $(-2,1,1,0)$, $(-2,1,2,-1)$, $(-1,0,1,-2)$, $(-1,1,2,0)$, $(0,0,1,-1)$, $(0,0,2,-2)$ \\
+ & $\frac12$ &
+  $(0,2,1,0)$, $(\frac12,2,1,\frac12)$, $(0,1,0,\frac12)$, $(0,1,0',\frac12)$,
+  $(\frac12,1,1,0)$, $(0,0',0,0)$, $(\frac12,0',0,\frac12)$ \\ \hline
+$\Kari$ & $2$ &
+  $(-1,1,1,0)$, $(-1,1,2,-1)$, $(0,0,1,-1)$, $(0,1,2,0)$ \\
+ & $\frac23$ &
+  $(-\frac13,1,0,\frac13)$, $(-\frac13,2,1,0)$, $(0,1,0,\frac23)$, $(0,1,1,-\frac13)$,
+  $(0,2,1,\frac13)$, \\
+ & & $(\frac13,1,1,0)$, $(\frac13,2,1,\frac23)$, $(\frac13,2,2,-\frac13)$,
+  $(\frac23,1,1,\frac13)$, $(\frac23,2,2,0)$
+\end{tabular}
+\caption{The tiles of Culik~\cite{culik_aperiodic_1996} and
+Kari~\cite{kari_small_1996}, written as tuples $(w,n,s,e)$ satisfying
+$q\,n+w=s+e$. In $\Culik$, $0'$ is a second digit with value~$0$.}
+\label{tab:tiles}
+\end{table}
+
+\medskip
+\noindent\textbf{Disclosure of AI use.}
+In the early stages of this work, the author used ChatGPT to explore the
+relationship between Culik's and Kari's tile sets and to help write the
+SageMath code. The author takes full responsibility for all mathematical
+claims and computations in this paper.
+
+%======================================================================
+\begin{thebibliography}{99}
+%======================================================================
+\bibitem{culik_aperiodic_1996}
+K.~Culik~II, An aperiodic set of 13 Wang tiles,
+\emph{Discrete Math.} \textbf{160} (1996), 245--251.
+
+\bibitem{kari_small_1996}
+J.~Kari, A small aperiodic set of Wang tiles,
+\emph{Discrete Math.} \textbf{160} (1996), 259--264.
+
+\bibitem{labbe_three-characterizations_2020}
+S.~Labb\'e, Three characterizations of a self-similar aperiodic 2-dimensional subshift,
+\emph{arXiv} \textbf{2012.03892v4} (2020).
+
+\bibitem{sagemath}
+The Sage Developers, \emph{SageMath, the Sage Mathematics Software System}
+(Version 10.9), \url{https://www.sagemath.org}.
+
+\bibitem{slabbe}
+S.~Labb\'e, \emph{slabbe, the Sage package}, \url{https://pypi.org/project/slabbe/}.
+
+\bibitem{youhuali_github}
+Y.~Li, \emph{Aperiodic Wang tile sets}, GitHub repository.\\
+\url{https://github.com/YouhuaLi/aperiodic-wang-tiles-sets}.
+\end{thebibliography}
+
+\end{document}
