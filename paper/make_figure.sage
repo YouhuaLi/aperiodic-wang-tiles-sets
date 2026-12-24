@@ -1,43 +1,37 @@
 r"""
-Write fig_omega.tex for the reflection of Kari's tiles followed by omega.
+Write fig_omega.tex for the half-turn of Kari's tiles followed by omega.
 Run (from paper/):  sage make_figure.sage
 """
 load('culik_kari_tiles.sage')
 
 DL = "dancing_links"
-V, omega = U.find_substitution([0, 1, 2, 3, 4, 5], i=2, radius=1, side="left", solver=DL)
-ok, vert, horiz, beta = V.is_equivalent(K_reflected, certificate=True)
+V, tau = U.find_substitution(list(range(6)), i=2, side="left", radius=1, solver=DL)
+ok, v, d, beta = K180.is_equivalent(V, certificate=True)
 assert ok
+omega = tau * beta
 
-# beta maps V to K_reflected. Index each image by the original Kari tile.
-images = {beta([[v]])[0][0]: omega([[v]])[0] for v in range(len(V))}
-assert set(images) == set(range(len(K)))
-
-# Kari, Fig. 1, read left to right in each row (indices into KARI).
-rows = [[1, 0, 2, 3], [5, 8, 10, 11, 13], [7, 9, 12, 4, 6]]
-assert sorted(sum(rows, [])) == list(range(len(K)))
+# Kari, Fig. 1, read left to right in each row.
+rows = [range(4), range(4, 9), range(9, 14)]
 
 def nice(label):
-    # Both papers prime the zero carry in the second family of tiles.
-    if label in ('z', '2/3:0', '1/2:0'):
-        return "0'"
-    c = QQ(label.split(':')[-1])
+    if label == z:
+        return z
+    c = QQ(label)
     if c.denominator() == 1:
         return str(c)
     sign = r'-\!' if c < 0 else ''
     return r'%s\frac{%s}{%s}' % (sign, abs(c.numerator()), c.denominator())
 
 def edges(tile):
-    e, n, w, s = tile
-    return ''.join('{%s}' % nice(a) for a in (w, n, s, e))
+    return ''.join('{%s}' % nice(a) for a in tile)
 
 def entry(k):
-    column = images[k]  # slabbe lists tiles from bottom to top
-    colour = 'black!8' if KARI[k][0][0] == 2 else 'green!12'
+    column = omega([[k]])[0]  # slabbe lists tiles from bottom to top
+    colour = 'black!8' if k < len(K2) else 'green!12'
     image = []
     for j, u in enumerate(column):
         y = '0' if len(column) == 1 else ('-0.5', '0.5')[j]
-        fill = 'blue!12' if CULIK[u][0][0] == 3 else 'orange!15'
+        fill = 'blue!12' if u < len(U3) else 'orange!15'
         image.append(r'  \omegatile{%s}{%s}%s' % (y, fill, edges(U[u])))
     return r'\omegamap{%s}%s{%%' % (colour, edges(K[k])) + '\n' + '\n'.join(image) + '}'
 

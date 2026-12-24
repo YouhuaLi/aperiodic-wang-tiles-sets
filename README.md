@@ -20,7 +20,7 @@ Requirements: [SageMath](https://www.sagemath.org/) with Labbé's
 | `14/` | `14a.sage`, `14b.sage` | 14a and 14b are self-similar (Fibonacci-sized blocks, area growth φ⁴) |
 | | `14a_tree.sage`, `14a_closure.sage` | the desubstitution tree and closure of 14a; `14a_closure.json` |
 | `24/` | `silver24.sage` | a 24-tile set: four desubstitutions lead to Labbé's 25 metallic mean tiles T2 for the silver ratio (arXiv:2312.03652), so it is aperiodic |
-| `paper/` | `culik_kari.tex` | draft note: Culik 13 is one desubstitution of Kari 14 (reflected); build with `make` (pdflatex + sagetex) |
+| `paper/` | `culik_kari.tex` | Culik’s 13 tiles desubstitute to Kari’s 14 tiles rotated 180°. Build with `make` (pdflatex + SageTeX). |
 
 Graphical demos of these sets (tiles, desubstitution chains, patches) are at
 https://dalaoli.dev/en/wang-tiles/.
