@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1798134988.68903 "/Users/y.li/code/math/aperiodic-wang-tiles-sets/paper/culik_kari.tex" "culik_kari.pdf" "culik_kari" 1798134989.69665 0
-  "/Users/y.li/code/math/aperiodic-wang-tiles-sets/paper/culik_kari.tex" 1798134988.40001 14585 5de8f1b6b1c1c02c234d831a0316c1b1 ""
+["pdflatex"] 1798240521.73961 "/Users/y.li/code/math/aperiodic-wang-tiles-sets/paper/culik_kari.tex" "culik_kari.pdf" "culik_kari" 1798240522.57864 0
+  "/Users/y.li/code/math/aperiodic-wang-tiles-sets/paper/culik_kari.tex" 1798240497.34896 14363 0984f8f3549177f8e1baff38d79216e7 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -199,11 +199,11 @@
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1774209607 3636776 dc5fa9b6b1453b9d196cd42edf876004 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
   "/usr/local/texlive/texmf-local/tex/latex/local/sagetex.sty" 1787765037 10690 c9b7eeffba1901ea222c65b6ef9d3cbc ""
-  "culik_kari.aux" 1798134989.58933 3205 977905ac2b8015991e3f25a740517846 "pdflatex"
-  "culik_kari.out" 1798134989.59183 1153 180051aae462b516505810b8a9dae896 "pdflatex"
-  "culik_kari.sagetex.scmd" 1798133835.72004 1855 4a8dfb13f5dd6579a07adbd81ffa25a9 ""
-  "culik_kari.sagetex.sout" 1798049972.35557 5354 32c108b9ec4561e987f4ff100bf02025 ""
-  "culik_kari.tex" 1798134988.40001 14585 5de8f1b6b1c1c02c234d831a0316c1b1 ""
+  "culik_kari.aux" 1798240522.48838 3205 76263a5da14c53e13530fa533feeb4fe "pdflatex"
+  "culik_kari.out" 1798240522.48998 1153 180051aae462b516505810b8a9dae896 "pdflatex"
+  "culik_kari.sagetex.scmd" 1798240519.38911 1791 deee32c0be443df8a6018e45754b7e55 ""
+  "culik_kari.sagetex.sout" 1798240519.3888 3089 e320b53208a3625745436a2f2b2094a0 ""
+  "culik_kari.tex" 1798240497.34896 14363 0984f8f3549177f8e1baff38d79216e7 ""
   "fig_omega.tex" 1798049812.69902 1957 219195fa95a3d5519d711f1a44cd6cb8 ""
   (generated)
   "culik_kari.aux"

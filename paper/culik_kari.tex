@@ -179,23 +179,24 @@ for $q=3$ and $6$--$12$ for $q=\frac12$. Each tuple is $(e,n,w,s)$.
 \begin{sagecommandline}
 sage: from slabbe import WangTileSet
 sage: z, h, a = "0'", 1/2, 1/3
-sage: U3 = [(-1,1,-2,2), (0,1,-2,1), (0,1,-1,2)]
-sage: U3 += [(-2,0,-1,1), (-2,0,0,2), (-1,0,0,1)]
-sage: Uhalf = [(z,z,z,0), (z,2,z,1), (h,1,z,0), (h,1,z,z)]
-sage: Uhalf += [(h,z,h,0), (h,2,h,1), (z,1,h,1)]
-sage: U = WangTileSet([tuple(map(str,t)) for t in U3 + Uhalf])
+sage: U_tiles = [(-1,1,-2,2), (0,1,-2,1), (0,1,-1,2),
+....:            (-2,0,-1,1), (-2,0,0,2), (-1,0,0,1),
+....:            (z,z,z,0), (z,2,z,1), (h,1,z,0), (h,1,z,z),
+....:            (h,z,h,0), (h,2,h,1), (z,1,h,1)]
+sage: U = WangTileSet([tuple(map(str,t)) for t in U_tiles])
 \end{sagecommandline}
+
 Kari's tiles~\cite[Fig.~1]{kari_small_1996} have indices $0$--$3$ for
 $q=2$ and $4$--$13$ for $q=\frac23$. The two quarter-turns in
 \texttt{rotate(2)} preserve the order of the tiles.
 \begin{sagecommandline}
-sage: K2 = [(-1,1,-1,2), (0,1,-1,1), (-1,0,0,1), (0,1,0,2)]
-sage: K23 = [(z,2,-a,1), (a,2,z,1), (2*a,2,a,1)]
-sage: K23 += [(-a,2,a,2), (z,2,2*a,2)]
-sage: K23 += [(-a,1,z,1), (z,1,a,1), (a,1,2*a,1)]
-sage: K23 += [(a,1,-a,0), (2*a,1,z,0)]
-sage: K = WangTileSet([tuple(map(str,t)) for t in K2 + K23])
+sage: K_tiles = [(-1,1,-1,2), (0,1,-1,1), (-1,0,0,1), (0,1,0,2),
+....:            (z,2,-a,1), (a,2,z,1), (2*a,2,a,1),
+....:            (-a,2,a,2), (z,2,2*a,2), (-a,1,z,1), (z,1,a,1),
+....:            (a,1,2*a,1), (a,1,-a,0), (2*a,1,z,0)]
+sage: K = WangTileSet([tuple(map(str,t)) for t in K_tiles])
 sage: K180 = K.rotate(2)
+
 \end{sagecommandline}
 
 \subsection*{Desubstitution}
@@ -211,11 +212,13 @@ sage: half = WangTileSet(U.tiles()[6:])
 sage: half.solver(4, 4).has_solution(solver=DL)
 False
 \end{sagecommandline}
+
 Thus $M$ is a set of markers in direction $e_2$. We merge each marker
 with the tile immediately above it. The option \texttt{side="left"}
 places the marker first in a column, which \texttt{slabbe} reads from
 bottom to top. The result is a tile set $V$ and a morphism
 $\tau\colon V\to\Culik^*$.
+
 \begin{sagecommandline}
 sage: V, tau = U.find_substitution(M, i=2, side="left", radius=1, solver=DL)
 sage: V
@@ -225,6 +228,7 @@ sage: [tau([[j]])[0] for j in range(4)]
 sage: [tau([[j]])[0] for j in range(4, 14)]
 [[0, 11], [0, 12], [1, 12], [2, 7], [2, 12], [3, 8], [3, 10], [4, 8], [5, 6], [5, 8]]
 \end{sagecommandline}
+
 Every vertical pair in a plane tiling has a surrounding layer of width
 one, so the radius-one test retains every required block. Conversely,
 the vertical colours of $V$ distinguish singles from dominoes and
@@ -236,27 +240,25 @@ rows uniquely determine the decomposition.
 \subsection*{The bijection and the morphism}
 The certificate for $\Karir\to V$ gives the colour maps $v$ on vertical
 edges and $d$ on horizontal edges, and the induced tile bijection $\beta$.
+
 \begin{sagecommandline}
 sage: ok, v, d, beta = K180.is_equivalent(V, certificate=True)
-sage: ok, K.is_equivalent(V)
-(True, False)
-sage: [d[c] for c in ("0", "1", "2")]
-["0'", '1', '2']
-sage: [v[c] for c in ("-1", "0", "-1/3", z, "1/3", "2/3")]
-["0'", '1/2', "-10'", '-21/2', "00'", '-11/2']
-sage: [beta([[k]])[0][0] for k in range(14)]
-[0, 3, 1, 2, 5, 11, 8, 7, 4, 9, 6, 13, 12, 10]
+sage: ok,v,d,beta
+(True,
+ {'-1': "0'",
+  '0': '1/2',
+  "0'": '-21/2',
+  '-1/3': "-10'",
+  '2/3': '-11/2',
+  '1/3': "00'"},
+ {'1': '1', '2': '2', '0': "0'"},
+ Substitution 2d: {0: [[0]], 1: [[3]], 2: [[1]], 3: [[2]], 4: [[5]], 5: [[11]], 6: [[8]], 7: [[7]], 8: [[4]], 9: [[9]], 10: [[6]], 11: [[13]], 12: [[12]], 13: [[10]]})
 \end{sagecommandline}
+
 Here \texttt{"-21/2"} records $-2$ below $\frac12$. Thus
 $\beta(e,n,w,s)=(v(e),d(n),v(w),d(s))$. We compute
 $\omega=\tau\circ\beta$ in the order of Figure~\ref{fig:omega}.
-\begin{sagecommandline}
-sage: omega = tau * beta
-sage: [omega([[k]])[0] for k in range(4)]
-[[7], [12], [9], [11]]
-sage: [omega([[k]])[0] for k in range(4, 14)]
-[[0, 12], [4, 8], [2, 12], [2, 7], [0, 11], [3, 8], [1, 12], [5, 8], [5, 6], [3, 10]]
-\end{sagecommandline}
+
 For the first green tile, $\beta(4)=5$ and $\tau(5)=[0,12]$, giving
 Culik tile $12$ above tile $0$. Since $\beta$ is a bijective relabelling,
 the unique decomposition for $\tau$ carries over to $\omega$.

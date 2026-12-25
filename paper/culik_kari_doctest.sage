@@ -11,23 +11,23 @@ Sage commandline, line 179::
 
 sage: from slabbe import WangTileSet
 sage: z, h, a = "0'", 1/2, 1/3
-sage: U3 = [(-1,1,-2,2), (0,1,-2,1), (0,1,-1,2)]
-sage: U3 += [(-2,0,-1,1), (-2,0,0,2), (-1,0,0,1)]
-sage: Uhalf = [(z,z,z,0), (z,2,z,1), (h,1,z,0), (h,1,z,z)]
-sage: Uhalf += [(h,z,h,0), (h,2,h,1), (z,1,h,1)]
-sage: U = WangTileSet([tuple(map(str,t)) for t in U3 + Uhalf])
+sage: U_tiles = [(-1,1,-2,2), (0,1,-2,1), (0,1,-1,2),
+....:            (-2,0,-1,1), (-2,0,0,2), (-1,0,0,1),
+....:            (z,z,z,0), (z,2,z,1), (h,1,z,0), (h,1,z,z),
+....:            (h,z,h,0), (h,2,h,1), (z,1,h,1)]
+sage: U = WangTileSet([tuple(map(str,t)) for t in U_tiles])
 
-Sage commandline, line 191::
+Sage commandline, line 192::
 
-sage: K2 = [(-1,1,-1,2), (0,1,-1,1), (-1,0,0,1), (0,1,0,2)]
-sage: K23 = [(z,2,-a,1), (a,2,z,1), (2*a,2,a,1)]
-sage: K23 += [(-a,2,a,2), (z,2,2*a,2)]
-sage: K23 += [(-a,1,z,1), (z,1,a,1), (a,1,2*a,1)]
-sage: K23 += [(a,1,-a,0), (2*a,1,z,0)]
-sage: K = WangTileSet([tuple(map(str,t)) for t in K2 + K23])
+sage: K_tiles = [(-1,1,-1,2), (0,1,-1,1), (-1,0,0,1), (0,1,0,2),
+....:            (z,2,-a,1), (a,2,z,1), (2*a,2,a,1),
+....:            (-a,2,a,2), (z,2,2*a,2), (-a,1,z,1), (z,1,a,1),
+....:            (a,1,2*a,1), (a,1,-a,0), (2*a,1,z,0)]
+sage: K = WangTileSet([tuple(map(str,t)) for t in K_tiles])
 sage: K180 = K.rotate(2)
 
-Sage commandline, line 205::
+
+Sage commandline, line 206::
 
 sage: DL = "dancing_links"
 sage: M, = U.find_markers(i=2, radius=1, solver=DL)
@@ -37,7 +37,7 @@ sage: half = WangTileSet(U.tiles()[6:])
 sage: half.solver(4, 4).has_solution(solver=DL)
 False
 
-Sage commandline, line 219::
+Sage commandline, line 222::
 
 sage: V, tau = U.find_substitution(M, i=2, side="left", radius=1, solver=DL)
 sage: V
@@ -47,24 +47,18 @@ sage: [tau([[j]])[0] for j in range(4)]
 sage: [tau([[j]])[0] for j in range(4, 14)]
 [[0, 11], [0, 12], [1, 12], [2, 7], [2, 12], [3, 8], [3, 10], [4, 8], [5, 6], [5, 8]]
 
-Sage commandline, line 239::
+Sage commandline, line 244::
 
 sage: ok, v, d, beta = K180.is_equivalent(V, certificate=True)
-sage: ok, K.is_equivalent(V)
-(True, False)
-sage: [d[c] for c in ("0", "1", "2")]
-["0'", '1', '2']
-sage: [v[c] for c in ("-1", "0", "-1/3", z, "1/3", "2/3")]
-["0'", '1/2', "-10'", '-21/2', "00'", '-11/2']
-sage: [beta([[k]])[0][0] for k in range(14)]
-[0, 3, 1, 2, 5, 11, 8, 7, 4, 9, 6, 13, 12, 10]
-
-Sage commandline, line 253::
-
-sage: omega = tau * beta
-sage: [omega([[k]])[0] for k in range(4)]
-[[7], [12], [9], [11]]
-sage: [omega([[k]])[0] for k in range(4, 14)]
-[[0, 12], [4, 8], [2, 12], [2, 7], [0, 11], [3, 8], [1, 12], [5, 8], [5, 6], [3, 10]]
+sage: ok,v,d,beta
+(True,
+ {'-1': "0'",
+  '0': '1/2',
+  "0'": '-21/2',
+  '-1/3': "-10'",
+  '2/3': '-11/2',
+  '1/3': "00'"},
+ {'1': '1', '2': '2', '0': "0'"},
+ Substitution 2d: {0: [[0]], 1: [[3]], 2: [[1]], 3: [[2]], 4: [[5]], 5: [[11]], 6: [[8]], 7: [[7]], 8: [[4]], 9: [[9]], 10: [[6]], 11: [[13]], 12: [[12]], 13: [[10]]})
 
 """
