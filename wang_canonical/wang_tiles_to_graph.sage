@@ -1,5 +1,6 @@
-# 在 Sage 中运行 load("wang_tiles_to_graph.sage") 即可使用。
-# 在本目录执行 sage -python -m sage.doctest wang_tiles_to_graph.sage 可运行下列例子。
+# Run load("wang_tiles_to_graph.sage") in Sage to load the function.
+# To run the examples, use the following command from this directory:
+# sage -python -m sage.doctest wang_tiles_to_graph.sage
 
 from itertools import combinations
 from sage.all import Graph
@@ -8,20 +9,27 @@ from slabbe import WangTileSet
 
 def wang_tiles_to_graph(tiles):
     """
-    将 slabbe 的 WangTileSet 转换为具有 4n + 4 个顶点的无向简单图。
+    Convert a set of n distinct Wang tiles to a simple undirected graph
+    with 4n + 4 vertices.
 
-    tiles 可直接传入 WangTileSet，也可以传入砖的列表。
-    每块砖按 (E, N, W, S) 即右、上、左、下给出，颜色必须可哈希。
-    重复砖只计一次。四个方向点构成辅助环，每块砖也有独立的四环。
-    顶点 (i, d) 表示第 i 块砖的 d 边，与方向点 d 相连。
-    同轴同色的砖顶点两两相连，E/W 和 N/S 分别使用独立的颜色表。
+    The tiles argument accepts a WangTileSet from slabbe or a list of tiles.
+    Each tile gives four hashable colours in (E, N, W, S) order (right,
+    top, left, bottom). Duplicate tiles count only once.
 
-    整体旋转或翻转、每轴分别改色、重排砖的顺序都保持图同构。
-    砖集包含（允许上述变换和单射改色）等价于诱导子图包含。
+    The four direction vertices form an auxiliary cycle, and each tile
+    has its own 4-cycle. Vertex (i, d) represents side d of tile i and
+    connects to direction vertex d. All side vertices with the same colour
+    on the same axis form a clique. The E/W and N/S axes use separate
+    colour palettes.
+
+    Rotating or reflecting the entire tile set, renaming colours independently
+    on each axis, and reordering the tiles preserve the graph up to isomorphism.
+    Tile set inclusion up to these transformations and injective colour
+    mappings is equivalent to induced subgraph containment.
 
     EXAMPLES:
 
-    用字符串颜色构造 WangTileSet，然后直接传入函数::
+    Create a WangTileSet with string colours and pass it directly to the function::
 
         sage: load("wang_tiles_to_graph.sage")
         sage: from slabbe import WangTileSet
@@ -33,19 +41,20 @@ def wang_tiles_to_graph(tiles):
         sage: G == wang_tiles_to_graph(K_tiles)
         True
 
-    原来的两砖反例仍然可以区分::
+    The graphs in the original two-tile counterexample remain distinguishable::
 
         sage: B = WangTileSet([("0", "0", "1", "0"), ("1", "0", "0", "0")])
         sage: G.is_isomorphic(wang_tiles_to_graph(B))
         False
 
-    顺时针旋转 90 度后，只需各做一次规范标号即可比较::
+    After a 90-degree clockwise rotation, compare the graphs by computing
+    a canonical labelling for each graph once::
 
         sage: R = wang_tiles_to_graph(K.rotate())
         sage: G.canonical_label() == R.canonical_label()
         True
 
-    加入一块砖，原图仍为诱导子图::
+    Adding a tile preserves the original graph as an induced subgraph::
 
         sage: small = wang_tiles_to_graph(K)
         sage: large = wang_tiles_to_graph(WangTileSet(K.tiles() + [("1", "1", "0", "0")]))
